@@ -1,0 +1,2822 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T02:43:28.166Z",
+  "threshold": 8,
+  "counts": {
+    "total": 205,
+    "passed": 33,
+    "byCategory": {
+      "experiments": 19,
+      "tools": 5,
+      "methods": 5,
+      "design": 4
+    }
+  },
+  "ingest": {
+    "arxiv": 4,
+    "pubmed": 38,
+    "crossref": 135,
+    "rss:Nature": 0,
+    "rss:Nature Biotechnology": 0,
+    "rss:Nature Methods": 0,
+    "rss:Nature Communications": 0,
+    "rss:Science": 30,
+    "rss:bioRxiv · Biochemistry": 0,
+    "rss:bioRxiv · Bioinformatics": 0
+  },
+  "errors": [],
+  "items": [
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "Designed multiple sequence alignments guide AlphaFold for improved modeling of loop-mediated protein-protein interactions.",
+      "abstract": "Accurate modeling of synthetic protein-protein interactions is essential for designing therapeutics, diagnostics, and molecular imaging reagents. Although deep learning has transformed protein structure prediction, modeling heteromeric interactions mediated by flexible loops-as in antibodies, nanobodies, and monobodies-remains challenging due to weak coevolutionary signals at binding interfaces and substantial conformational variability. Here, we present a framework that guides AlphaFold predictions of loop-mediated interactions using synthetic multiple sequence alignments (MSAs) generated through ProteinMPNN interface design. Benchmarks across nanobody-, antibody-, and monobody-antigen complexes show that designed MSAs encode interface-specific contact information that can be leveraged in two complementary ways. First, AlphaFold2-Multimer and AlphaFold3 predictions conditioned on designed MSAs produce confident and accurate structures for compatible interfaces, while yielding low-confidence or structurally inconsistent predictions for incompatible sequences or docking poses, enabling improved evaluation of candidate protein-protein complex models-particularly relevant for protein design. Second, when applied to AlphaFold-predicted structures, designed MSAs guide structural refinement and reranking, enabling the development of a strategy that improves blind structure prediction in low-confidence cases without exhaustive sampling. Together, these results establish designed MSAs as controllable inputs for structure prediction, with applications in protein design and blind pre",
+      "authors": [
+        "Carcel&#xe9;n L",
+        "Casades&#xfa;s A",
+        "Marcos E"
+      ],
+      "date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43032903/",
+      "doi": "10.1002/pro.70882",
+      "venue": "Protein science : a publication of the Protein Society",
+      "pmid": "43032903",
+      "id": "doi:10.1002/pro.70882",
+      "tags": [],
+      "score": 30,
+      "pass": true,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2",
+        "P1"
+      ],
+      "reasons": {
+        "core": [
+          "protein design",
+          "nanobody",
+          "protein-protein interaction"
+        ],
+        "method": [
+          "structure prediction",
+          "agent"
+        ],
+        "context": [
+          "benchmark",
+          "deep learning"
+        ],
+        "venue": "science (+5)",
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "De novo generation and computational screening of dual-targeting short peptide inhibitors against PBP2b and PBP2x in drug-resistant Streptococcus Pneumoniae.",
+      "abstract": "Deep learning has greatly advanced de novo protein design, yet its application to rational short peptide design remains underexplored. Here, we developed SPB-Seeker (Short Peptide Binder Seeker), an integrated pipeline combining deep learning-based generative models with computational chemistry screening to discover dual-target short peptide inhibitors. Using penicillin-binding proteins PBP2b and PBP2x from drug-resistant Streptococcus pneumoniae as targets, AFDesign, RFdiffusion, and BoltzGen were employed to generate an initial library of 1101 candidate sequences. Subsequently, ESM2 was employed to extract sequence embeddings for diversity analysis, which revealed distinct algorithmic biases among the three generative models, and was then used as the feature extractor of a prediction framework for early-stage toxicity screening. Candidates were further prioritized through molecular docking, tiered molecular dynamics simulations, and MM/PB(GB)SA binding free energy calculations. Three peptides, AFD1, BG3, and RFD2, showed high binding stability, with BG3 displaying the strongest dual-target binding, achieving binding free energies of - 52.777 kcal/mol for PBP2b and - 74.071 kcal/mol for PBP2x. Interestingly, quantum chemical calculations using cluster model and the Interaction Region Indicator (IRI) method analyses indicated that BG3 adopts a stable cyclic-like conformation when bound to PBP2x, driven by proline-induced turns, intramolecular hydrogen bonds, and terminal C-H···π interactions. Overall, SPB-Seeker provides an extensible computational framework for targeted sh",
+      "authors": [
+        "Li Z",
+        "Tian F",
+        "Jiang S",
+        "Dong S",
+        "Tian F"
+      ],
+      "date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42693314/",
+      "doi": "10.1007/s11030-026-11714-z",
+      "venue": "Molecular diversity",
+      "pmid": "42693314",
+      "id": "doi:10.1007/s11030-026-11714-z",
+      "tags": [],
+      "score": 24,
+      "pass": true,
+      "category": "tools",
+      "projectsSuggested": [
+        "P2",
+        "P1"
+      ],
+      "reasons": {
+        "core": [
+          "binder",
+          "protein design",
+          "de novo protein"
+        ],
+        "method": [
+          "diffusion",
+          "generative model"
+        ],
+        "context": [
+          "deep learning"
+        ],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "RATAN-PBind: Retrieval-Augmented, Target-Aware Nomination of de novo protein binders within a characterized applicability domain.",
+      "abstract": "De novo binder design produces thousands of candidate sequences per campaign and experimental success stays low, so a campaign on a target that already has labelled candidates needs an inexpensive way to decide which to test. We present RATAN-PBind (Retrieval-Augmented, Target-Aware Nomination for Protein Binding), a gradient-boosted model that ranks candidate binders from composition and physicochemical descriptors, design-method priors, structure-derived scores and a target-conditioned prototype-similarity feature from ESM-2 embeddings, fitted on 1,846 of 2,630 labelled protein-target pairs across 24 targets. The central result is a measured applicability domain, with the regime reported for each candidate. In distribution the model reaches a held-out area under the receiver operating characteristic curve (AUROC) of 0.946 (95% confidence interval 0.920-0.969); a fresh campaign on a known target gives 0.70-0.76, and the leakage-free nested cross-validated estimate is 0.895. The top-ranked 10% is enriched 4.65-fold over the 17.1% test-set binding rate in distribution, and 1.7 to 3.6-fold when a design method or author is held out. Performance falls to near chance for a target held out of training and to chance for an independent external collection of binders. The new-target case is partly recoverable: over 100 support draws, adding two labelled binders and two non-binders to the prototype database raises mean AUROC from 0.574 to 0.685 without retraining, with draws from 0.302 to 0.994. The model classifies binding rather than ranking affinity, and its nominations have not",
+      "authors": [
+        "Kartic J",
+        "Park TS"
+      ],
+      "date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133448/",
+      "doi": "10.1186/s13321-026-01345-9",
+      "venue": "Journal of cheminformatics",
+      "pmid": "43133448",
+      "id": "doi:10.1186/s13321-026-01345-9",
+      "tags": [],
+      "score": 20,
+      "pass": true,
+      "category": "tools",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "binder",
+          "binders",
+          "de novo protein",
+          "protein binder"
+        ],
+        "method": [
+          "retrieval"
+        ],
+        "context": [],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "Cerebra: A computationally efficient framework for accurate protein structure prediction.",
+      "abstract": "Remarkable progress has been made in the field of protein structure prediction. Representative methods like AlphaFold and RoseTTAFold achieve prediction accuracy close to experimental structural determination, but at the cost of heavy computational consumption for model training. In this work, we propose a new framework, Cerebra, for improving the computational efficiency of protein structure prediction. In this network architecture, multiple sets of atomic coordinates are predicted parallelly and their mutual complementarity is leveraged to rapidly improve the quality of predicted structures through a new attention mechanism named path synthesis attention (PSA). Consequently, Cerebra markedly reduces the computational consumption, achieving evident acceleration on both model training and inference, in comparison to OpenFold, the academic version of AlphaFold2. When evaluated on the CAMEO 2025 dataset, the Cerebra model trained on a limited number of GPUs shows comparable performance to the published OpenFold model that has been thoroughly optimized using a plethora of computational resources. Moreover, ablation studies confirm that the PSA mechanism efficiently accelerates the network convergence, suggesting its potential in handling the many-body effects of protein geometries in graph-based models. Finally, the fast inference of Cerebra effectively assists hallucination-based de novo protein backbone design, allowing the production of abundant backbone structures with sufficient designability and novelty.",
+      "authors": [
+        "Hu J",
+        "Wang W",
+        "Zhang B",
+        "Cao Y",
+        "Gong H"
+      ],
+      "date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43032921/",
+      "doi": "10.1002/pro.70846",
+      "venue": "Protein science : a publication of the Protein Society",
+      "pmid": "43032921",
+      "id": "doi:10.1002/pro.70846",
+      "tags": [],
+      "score": 19,
+      "pass": true,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "de novo protein"
+        ],
+        "method": [
+          "hallucination",
+          "structure prediction"
+        ],
+        "context": [
+          "dataset"
+        ],
+        "venue": "science (+5)",
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "StructGRPO: Structure-Feedback Reinforcement Learning for Fixed-Backbone Protein Sequence Design.",
+      "abstract": "Fixed-backbone protein sequence design aims to generate amino acid sequences that can fold into a target conformation, a key task in protein engineering, functional protein design, and drug development. Existing deep learning methods largely rely on natural-sequence supervision and optimize sequence recovery or conditional likelihood, which do not directly ensure structural self-consistency. Because one backbone may correspond to multiple foldable sequences, these objectives can be misaligned with the actual design goal. We propose StructGRPO, a reinforcement learning framework driven by structure-prediction feedback for fixed-backbone protein sequence design. An attention-enhanced hypergraph neural network models backbone geometry through spatial neighborhoods and contact relationships, capturing local structural constraints and long-range interactions. A ProteinMPNN-style policy network generates candidate sequences for refolding with ESMFold. Rewards based on target-structure similarity, spatial deviation, structural confidence, and hydrophobic-core plausibility guide policy fine-tuning through a task-adapted objective inspired by group relative policy optimization. This closed loop integrates sequence generation, structure prediction, and reward optimization, directly optimizing the predicted structural self-consistency of generated sequences with the target backbone. Computational experiments on the CATH 4.2 dataset show that StructGRPO achieves good predicted structural self-consistency while maintaining high candidate-sequence diversity. For proteins with 150 to 300",
+      "authors": [
+        "Li Y",
+        "Dong B",
+        "Wang X",
+        "Xu D"
+      ],
+      "date": "2026-01-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43135301/",
+      "doi": "10.34133/csbj.0280",
+      "venue": "Computational and structural biotechnology journal",
+      "pmid": "43135301",
+      "id": "doi:10.34133/csbj.0280",
+      "tags": [],
+      "score": 18,
+      "pass": true,
+      "category": "methods",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "protein design"
+        ],
+        "method": [
+          "structure prediction",
+          "sequence design",
+          "reinforcement learning"
+        ],
+        "context": [
+          "dataset",
+          "deep learning"
+        ],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "HER2-Targeted Radiopharmaceutical Development by De Novo Protein Design.",
+      "abstract": "Radiopharmaceutical therapies have become central to precision oncology but remain limited by the size, pharmacokinetics, and development timelines of traditional molecular scaffolds. Recent advances in de novo protein design offer a potential strategy to rapidly generate customizable protein binders optimized for imaging and therapeutic applications. However, the feasibility of translating such designs into functional in vivo theranostics remains largely untested. Methods: We used a protein design platform to create small de novo binders (50-75 amino acids) targeting a clinically relevant tumor-associated antigen (human epidermal growth factor receptor 2). Candidate binders were screened using enzyme-linked immunosorbent assay and biolayer interferometry, followed by biophysical characterization, radiolabeling with 64 Cu, and evaluation in cell-based assays and murine xenograft models using PET imaging. Results: From an initial design campaign, 3 binders demonstrated target-specific binding in vitro, with 1 candidate, V4n0, selected for further study. V4n0 is a 6.4-kDa de novo-designed protein exhibiting nanomolar affinity, high thermal stability, and efficient recombinant expression. When conjugated to NOTA and radiolabeled with 64 Cu, V4n0 demonstrated specific binding to target-positive cells and rapid tumor accumulation in vivo, with favorable tumor-to-blood contrast relative to negative controls. Conclusion: These findings establish the feasibility of de novo protein design as a viable and rapid approach for generating functional radiopharmaceuticals. Although further",
+      "authors": [
+        "Rathbun LA",
+        "Houson HA",
+        "Mahmood U",
+        "Lapi SE",
+        "Larimer BM"
+      ],
+      "date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132515/",
+      "doi": "10.2967/jnumed.126.273422",
+      "venue": "Journal of nuclear medicine : official publication, Society of Nuclear Medicine",
+      "pmid": "43132515",
+      "id": "doi:10.2967/jnumed.126.273422",
+      "tags": [],
+      "score": 17,
+      "pass": true,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "binder",
+          "binders",
+          "protein design",
+          "de novo protein",
+          "protein binder"
+        ],
+        "method": [],
+        "context": [],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "Computational strategies for targeting mitochondrial dysfunction.",
+      "abstract": "Mitochondria are central regulators of cellular metabolism, signaling, apoptosis, and stress adaptation, making them attractive but challenging therapeutic targets in aging, neurodegeneration, cancer, cardiovascular, and metabolic diseases. Many mitochondrial proteins operate through dynamic conformations, extended protein-protein interaction surfaces, or transient assemblies whose modulation may be difficult with conventional small molecules. Small biological binders, including peptides, mini-proteins, and nanobodies, offer an emerging alternative because they can achieve high affinity and specificity against complex interfaces while enabling state-selective modulation. However, successful mitochondrial targeting requires overcoming additional barriers related to intracellular delivery, mitochondrial import, and submitochondrial localization. This review summarizes current computational strategies for designing binders against mitochondrial targets, with a particular focus on workflows that integrate structural biology, physics-based modeling, and artificial intelligence (AI). We discuss both established and emerging approaches, including rational and structure-guided design, molecular modeling, and AI-enabled generation of peptides, nanobodies, and other compact biological binders. Finally, we highlight recent successful applications to mitochondrial systems. Particular attention is given to challenges unique to mitochondrial systems, conformational heterogeneity, and compatibility with mitochondrial trafficking pathways. We also examine a recent proof-of-concept study on",
+      "authors": [
+        "Milewski L",
+        "Bazzani V",
+        "Vascotto C",
+        "Siedlecki P"
+      ],
+      "date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43111501/",
+      "doi": "10.1007/s43440-026-00923-w",
+      "venue": "Pharmacological reports : PR",
+      "pmid": "43111501",
+      "id": "doi:10.1007/s43440-026-00923-w",
+      "tags": [],
+      "score": 17,
+      "pass": true,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "binder",
+          "binders",
+          "protein-protein interaction"
+        ],
+        "method": [],
+        "context": [],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": [
+          "small molecule"
+        ]
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "Artificial Intelligence and Protein Design: A retrospective study on 20-year emerging trends and core research areas from bibliometric perspectives.",
+      "abstract": "Protein design has numerous applications in synthetic biology, drug discovery, and bioengineering. Recently, there has been a revolution in this field due to the emergence of artificial intelligence. At the forefront are deep learning models (DLMs). The impact of these models on the design pipeline is so transformative that it leads to radical advances in prediction accuracy, functional enrichment, and de novo synthesis of proteins. We performed bibliometric analysis on a Web of Science data-set (2006-2025) obtained through a targeted keyword search. Our analysis method orchestrated the use of standard tools such as CiteSpace and VOSviewer for co-citation, keyword co-occurrence, and burst detection, while we used custom python scripts to generate more nuanced plots for collaboration networks and intellectual overlap. Based on the bibliometric analysis, we observe a sudden jump in publication counts after the year 2018. This period also coincides with the publication of many methodological breakthroughs such as AlphaFold2 and RoseTTAFold. The analysis revealed three major intellectual clusters focused around protein structure prediction, directed evolution, and de novo design of proteins. DLMs play a major role in the publication impact of generating functional protein sequences, with frameworks such as ProteinMPNN having a notable citation footprint. Although China and the United States dominated in raw publication volume, citation impact told a different story-Switzerland ranked second in per-publication influence, suggesting that research programs combining computational",
+      "authors": [
+        "Zhao W",
+        "Pan X",
+        "Yang W",
+        "Liu Z",
+        "Wei X",
+        "Lin A"
+      ],
+      "date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42470596/",
+      "doi": "10.1007/s12602-026-11131-6",
+      "venue": "Probiotics and antimicrobial proteins",
+      "pmid": "42470596",
+      "id": "doi:10.1007/s12602-026-11131-6",
+      "tags": [],
+      "score": 16,
+      "pass": true,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "protein design",
+          "de novo design"
+        ],
+        "method": [
+          "structure prediction"
+        ],
+        "context": [
+          "deep learning"
+        ],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "Intelligent De novo Design of Multifunctional Taste Peptides via an integrated deep learning, conditional diffusion, and reinforcement learning platform.",
+      "abstract": "Taste peptides from dietary proteins elicit taste sensations and have reported bioactivities, but their rational prioritization remains hampered by the limited throughput of conventional screening. Here, we describe a multi-stage computational workflow for de novo prioritization of multifunctional taste peptides, combining multi-task benchmarking, conditional diffusion sequence generation, feature-space novelty filtering, and PPO-based sequence optimization. A multi-label dataset of 4801 experimentally reported peptides was assembled from BIOPEP-UWM, MBPDB, FermFooDb, and published taste-peptide benchmark sets. The best-performing classifiers achieved area under the receiver operating characteristic curve (AUC-ROC) values of 0.923 (umami), 0.872 (bitter), 0.828 (ACE-inhibitory), and 0.807 (antioxidant), with bootstrap 95% confidence intervals estimated for each task. Conditional diffusion yielded 9401 unique candidates after validity filtering and deduplication. Novelty-aware filtering and an independently optimized PPO policy were compared using the same composite reward. The novelty score used for ranking is a Euclidean feature-space distance rather than a flow-matching likelihood. All outputs are presented as computational priorities for synthesis and experimental validation, not as measured activities.",
+      "authors": [
+        "Xiong H",
+        "Wang Y",
+        "Pu S",
+        "Shao G"
+      ],
+      "date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42800094/",
+      "doi": "10.1016/j.foodchem.2026.151247",
+      "venue": "Food chemistry",
+      "pmid": "42800094",
+      "id": "doi:10.1016/j.foodchem.2026.151247",
+      "tags": [],
+      "score": 16,
+      "pass": true,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2",
+        "P1"
+      ],
+      "reasons": {
+        "core": [
+          "de novo design"
+        ],
+        "method": [
+          "diffusion",
+          "reinforcement learning"
+        ],
+        "context": [
+          "benchmark",
+          "dataset",
+          "experimental validation",
+          "deep learning"
+        ],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "Computational design of antimicrobial peptide nanopores.",
+      "abstract": "Antibiotic resistance is a global health threat, driving the need for new molecules that kill bacteria via nontraditional mechanisms. Here, we present a computational de novo design strategy for α-helical peptides that self-assemble into large, stable and membrane-spanning nanopores with antimicrobial activity, including in vivo efficacy against drug-resistant pathogens. Molecular dynamics simulations guided the selection of sequences for transmembrane barrel-stave pore formation, which were validated by microscopy, electrophysiology and fluorescence assays. Using computational and experimental analyses, including negative design controls, we developed general design guidelines and 52 modular sequence templates with tunable antimicrobial, pore-forming properties. Mechanistic studies confirmed bacterial cytoplasmic membrane disruption via designed nanopore formation. A tuned lead peptide selectively killed drug-resistant ESKAPEE bacteria, including Acinetobacter baumannii, without harming human cells, and showed anti-infective efficacy in preclinical mouse infection models. The framework presented here enables the design of synthetic peptide nanopores for precision antimicrobials, anticancer agents, molecular sensors and delivery systems.",
+      "authors": [
+        "Deb R",
+        "Torres MDT",
+        "Kabelka I",
+        "P&#x159;ibyl J",
+        "Bendov&#xe1; KD",
+        "Vreeker E"
+      ],
+      "date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42547543/",
+      "doi": "10.1038/s41589-026-02269-z",
+      "venue": "Nature chemical biology",
+      "pmid": "42547543",
+      "id": "doi:10.1038/s41589-026-02269-z",
+      "tags": [],
+      "score": 15,
+      "pass": true,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "de novo design"
+        ],
+        "method": [
+          "agent"
+        ],
+        "context": [],
+        "venue": "nature (+5)",
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "Deep generative models in biological sequence and structure analysis and design.",
+      "abstract": "Deep generative models have transformed biological sequence modeling from predictive analysis toward increasingly controllable design. Early biological applications of Variational Autoencoders (VAEs) and Generative Adversarial Networks (GANs) established latent representation learning and sequence synthesis, while recent advances in transformer-based language models, discrete diffusion, flow-matching, and multimodal generative frameworks have substantially expanded the scope of biological design. This review examines generative models for DNA, RNA, and protein sequence design, emphasizing how different model classes represent biological constraints, operate over discrete and continuous spaces, and integrate sequence, structure, and function. We compare VAEs, GANs, autoregressive and masked language models, diffusion models, and flow-based approaches across genomics, transcriptomics, and proteomics, with particular attention to controllability, long-range dependency modeling, structural grounding, generalization, and experimental utility. We further examine evaluation strategies, out-of-distribution generalization, and closed-loop design-build-test-learn workflows that connect in silico generation with empirical validation. We distinguish fundamental modality-dependent constraints including sequence discreteness, context length, structural coupling, and physical or thermodynamic requirements from architecture-dependent advantages that reflect the current state of the field. Current studies suggest that long-context models are particularly useful for genome-scale representati",
+      "authors": [
+        "Palizban F",
+        "Sarbishegi M",
+        "Qu H",
+        "Saeidian AH",
+        "Mehrmohamadi M",
+        "Glessner J"
+      ],
+      "date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42716354/",
+      "doi": "10.1016/j.biotechadv.2026.109039",
+      "venue": "Biotechnology advances",
+      "pmid": "42716354",
+      "id": "doi:10.1016/j.biotechadv.2026.109039",
+      "tags": [],
+      "score": 14,
+      "pass": true,
+      "category": "experiments",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [
+          "diffusion",
+          "generative model",
+          "language model",
+          "sequence design"
+        ],
+        "context": [],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "High-throughput antibody screening with high-quality factor nanophotonics and bioprinting.",
+      "abstract": "Empirical investigation of the quintillion-scale, functionally diverse antibody repertoires that can be generated synthetically or naturally is critical for identifying potential biotherapeutic leads yet remains burdensome. We present high-throughput nanophotonics- and bioprinter-enabled screening (HT-NaBS), a multiplexed assay for large-scale, sample-efficient, and rapid characterization of antibody libraries. Our platform is built upon independently addressable pixelated nanoantennas exhibiting wavelength-scale mode volumes, high-quality factors exceeding 5000, and pattern densities exceeding 1 million sensors per square centimeter. Our custom-built acoustic bioprinter enables individual sensor functionalization via the deposition of picoliter droplets from a library of capture antigens at rates up to 25,000 droplets per second. We detect subtle differentiation in the target binding signature through spatially resolved spectral imaging of hundreds of resonators simultaneously, elucidating antigen-antibody binding kinetic rates, affinity constant, and specificity. We demonstrate HT-NaBS on a panel of antibodies targeting severe acute respiratory syndrome coronavirus 2, influenza A, and influenza B antigens, with a subpicomolar limit of detection within 30 minutes. Furthermore, through epitope binning analysis, we demonstrate the competence and diversity of a library of native antibodies targeting functional epitopes on a priority pathogen (H5N1 bird flu) and on glycosylated therapeutic cetuximab antibodies against epidermal growth factor receptor. With a roadmap to image t",
+      "authors": [
+        "Abdollahramezani S",
+        "Omo-Lamai D",
+        "Bosman GP",
+        "Hemmatyar O",
+        "Dagli S",
+        "Dolia V"
+      ],
+      "date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43124186/",
+      "doi": "10.1126/sciadv.ady1529",
+      "venue": "Science advances",
+      "pmid": "43124186",
+      "id": "doi:10.1126/sciadv.ady1529",
+      "tags": [],
+      "score": 13,
+      "pass": true,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2",
+        "P1"
+      ],
+      "reasons": {
+        "core": [
+          "epitope"
+        ],
+        "method": [],
+        "context": [
+          "high-throughput"
+        ],
+        "venue": "science (+5)",
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "A general framework for modelling realistic protein evolution in time.",
+      "abstract": "Models of protein evolution are foundational to biology, underpinning essential techniques such as phylogenetic tree inference 1-3 , ancestral sequence reconstruction 4 , multiple sequence alignment 5 , variant effect prediction 6 and protein design 7 . Historically, for computational tractability, these models have relied on the simplifying-but biologically unrealistic-assumption that sites in a given protein evolve independently of each other. A crucial test of any evolutionary model is its ability to simulate realistic evolutionary trajectories, but the independent-sites assumption leads to simulations that poorly reflect the complexity of natural protein evolution. Here we introduce PEINT (protein evolution in time)-a flexible and generalizable deep learning framework for modelling how the entire protein sequence evolves over time while incorporating complex interactions between sites. This framework enables learning realistic patterns of constrained evolutionary transitions directly from millions of protein sequences spanning diverse fold families. Furthermore, unlike classical models that require pre-aligned sequences, PEINT learns indel dynamics directly from raw, unaligned sequences, thereby eliminating potential biases from alignment errors that can lead to incorrect inference of evolutionary patterns. By capturing higher-order epistatic interactions and modelling insertion-deletion processes that classical models typically ignore, PEINT accurately reproduces key signatures of natural evolution, including conservation patterns and family-specific dynamics. When sim",
+      "authors": [
+        "Koehl A",
+        "Prillo S",
+        "Cao Y",
+        "Liu M",
+        "Xiong J",
+        "Weng L"
+      ],
+      "date": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127040/",
+      "doi": "10.1038/s41586-026-11370-1",
+      "venue": "Nature",
+      "pmid": "43127040",
+      "id": "doi:10.1038/s41586-026-11370-1",
+      "tags": [],
+      "score": 13,
+      "pass": true,
+      "category": "methods",
+      "projectsSuggested": [
+        "P2",
+        "P1"
+      ],
+      "reasons": {
+        "core": [
+          "protein design"
+        ],
+        "method": [],
+        "context": [
+          "deep learning"
+        ],
+        "venue": "nature (+5)",
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "Reshaping the scissors: From directed evolution to AI-driven design for enhanced Cas performance.",
+      "abstract": "CRISPR/Cas gene editing holds great promise for applications in agricultural breeding and gene therapy; however, native Cas proteins face bottlenecks such as off-target effects, PAM limitations, and delivery challenges. This review explores a three-tiered, progressive, and synergistic analytical framework comprising directed evolution, rational structural design, and integrated protein engineering. Following the logic of \"random exploration-precision modification-system integration,\" it systematically clarifies the principles, advantages, disadvantages, and complementary interactions among these three optimization techniques. By comprehensively mapping the entire technical pathway for Cas protein improvement, this study fills a gap in systematic analysis within the field and provides a theoretical framework for tiered, synergistic modification to support the development of high-performance editors. The paper further analyzes a novel research and development paradigm in which AI and protein language models profoundly empower Cas modification. It summarizes intelligent toolchains such as structure prediction, virtual mutation, and de novo design of artificial Cas proteins, and highlights the unique advantages of AI in overcoming the performance trade-offs inherent in traditional protein engineering. At the same time, it identifies existing challenges, such as data scarcity and insufficient model interpretability, and looks ahead to how multimodal gene-editing large language models and automated closed-loop experimental systems will drive the iterative development of miniaturi",
+      "authors": [
+        "Cheng X",
+        "Ruan W",
+        "Jin Z",
+        "Suo L",
+        "Ma Y",
+        "Jiang L"
+      ],
+      "date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42953289/",
+      "doi": "10.1016/j.bidere.2026.100124",
+      "venue": "Biodesign research",
+      "pmid": "42953289",
+      "id": "doi:10.1016/j.bidere.2026.100124",
+      "tags": [],
+      "score": 13,
+      "pass": true,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "de novo design"
+        ],
+        "method": [
+          "language model",
+          "structure prediction"
+        ],
+        "context": [],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "Cytochrome P450 enzymes in the biosynthesis of bioactive diterpenoids from traditional chinese medicinal plants.",
+      "abstract": "Cytochrome P450 enzymes play key catalytic roles in the biosynthesis of diterpenoid natural products from traditional Chinese medicinal plants. Operating through a conserved heme-thiolate catalytic cycle and Compound I-driven oxidation, these enzymes mediate most post-cyclization oxidative tailoring of diterpene scaffolds, including hydroxylation, epoxidation, carbon-skeleton rearrangement, and lactone formation. This review surveys the biosynthetic pathways of seven representative diterpenoids, namely tanshinones, paclitaxel, triptolide, andrographolide, ginkgolides, forskolin, and oridonin, in which sequential site-selective hydroxylation and multifunctional catalysis are recurring features, whereas carbon-skeleton remodeling proceeds through pathway-specific modes, including Wagner-Meerwein methyl migration in triptolide, NIH-shift alkyl migration and dual C-C bond cleavage in ginkgolides, and oxidative oxetane-ring formation in paclitaxel, with lactone ring construction observed in the andrographolide, triptolide, and ginkgolide pathways. Atomic-level studies of representative enzymes CYP76AH1, CYP725A4, TOT1, and TmCYP1 further clarify how substrate recognition, regioselectivity, and catalytic trajectories are governed within the active site, providing a basis for rational enzyme engineering. Finally, the prospects of artificial intelligence-assisted protein design for engineering P450 catalytic elements are discussed, encompassing structure prediction, protein language model-based mutational prescreening, and de novo catalytic-pocket design, along with their potential",
+      "authors": [
+        "Zhang Z",
+        "Li W",
+        "Li H"
+      ],
+      "date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42801963/",
+      "doi": "10.1016/j.fitote.2026.107495",
+      "venue": "Fitoterapia",
+      "pmid": "42801963",
+      "id": "doi:10.1016/j.fitote.2026.107495",
+      "tags": [],
+      "score": 13,
+      "pass": true,
+      "category": "design",
+      "projectsSuggested": [
+        "P2",
+        "P1"
+      ],
+      "reasons": {
+        "core": [
+          "protein design"
+        ],
+        "method": [
+          "language model",
+          "structure prediction"
+        ],
+        "context": [],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "The Role of Artificial Intelligence and Machine Learning in Predictive Virology: Forecasting, Tracking, and Combating Viral Threats.",
+      "abstract": "The escalating threat of viral pandemics, dramatically illustrated by the COVID-19 crisis, has exposed the critical shortcomings of conventional reactive virology in addressing rapidly evolving pathogens. This review introduces predictive virology (PV) as an artificial intelligence (AI)-driven discipline within broader epidemic intelligence and public health surveillance that uses advanced computational tools to forecast viral threats and accelerate countermeasure design. The current review systematically examines how AI-driven approaches ( e.g. , machine learning and deep learning) are reshaping virology by integrating vast genomic datasets, multimodal surveillance signals, and advanced computational models to anticipate viral emergence and evolution before widespread transmission occurs. Core pillars of PV discussed include zero-shot mutational fitness and antigenic escape prediction using large protein language models; multimodal early-warning systems that fuse wastewater monitoring, digital epidemiology, mobility data, and social media; neural differential equation-based transmission modeling; generative AI for de novo design of broad-spectrum antivirals and vaccines; and ecological risk assessment of zoonotic spillovers. In retrospective benchmarks against deep mutational scanning experiments and real-world epidemiological outcomes (SARS-CoV-2 variants, influenza, and other outbreaks), several AI-powered tools have demonstrated performance comparable to or exceeding traditional methods, although prospective validation at scale remains limited. Despite remarkable progre",
+      "authors": [
+        "Farrag MA"
+      ],
+      "date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42461270/",
+      "doi": "10.1177/15303667261469037",
+      "venue": "Vector borne and zoonotic diseases (Larchmont, N.Y.)",
+      "pmid": "42461270",
+      "id": "doi:10.1177/15303667261469037",
+      "tags": [],
+      "score": 13,
+      "pass": true,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2",
+        "P1"
+      ],
+      "reasons": {
+        "core": [
+          "de novo design"
+        ],
+        "method": [
+          "language model"
+        ],
+        "context": [
+          "benchmark",
+          "dataset",
+          "deep learning"
+        ],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": [
+          "epidemiology"
+        ]
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "AminSFlow: Composing Position-Aware Discrete Flow Matching for Smooth Inverse Folding.",
+      "abstract": "Protein inverse folding is a fundamental task in computational protein design that aims to generate amino acid sequences compatible with a given protein backbone structure. However, the inherently one-to-many relationship between protein structures and sequences makes it challenging to generate diverse sequences while preserving structural compatibility. Although existing autoregressive and diffusion-based approaches have advanced inverse folding, sequential decoding limits the revision of previously generated residues, while uniform refinement schedules may insufficiently accommodate heterogeneous structural constraints across residue positions. These limitations motivate the development of a more flexible generative framework that enables position-aware sequence refinement while maintaining sequence diversity. To address these issues, we present AminSFlow, a position-aware discrete flow-matching framework for inverse folding of protein backbone structures, which progressively refines structure-derived sequence priors through residue-specific stochastic updates. During training, AminSFlow constructs discrete probability paths between structure-derived sequence priors and native residue sequences, with position-dependent interpolation schedules and compatibility-weighted training. During inference, residue-specific update probabilities modulate the refinement process, while Bernoulli sampling introduces stochasticity into token revisions. This approach is designed to accommodate heterogeneous residue constraints while retaining variability across generated sequences. Throug",
+      "authors": [
+        "Zhang R",
+        "Lou Y",
+        "Chen H",
+        "Wang H",
+        "Huang Y"
+      ],
+      "date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108763/",
+      "doi": "10.1093/bioinformatics/btag880",
+      "venue": "Bioinformatics (Oxford, England)",
+      "pmid": "43108763",
+      "id": "doi:10.1093/bioinformatics/btag880",
+      "tags": [],
+      "score": 13,
+      "pass": true,
+      "category": "tools",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "protein design"
+        ],
+        "method": [
+          "diffusion",
+          "inverse folding"
+        ],
+        "context": [],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "PRIDE: A Survey and Benchmark for Structure-guided Protein Design with Deep Learning.",
+      "abstract": "Protein design is to generate new protein sequences with specific functions or structures based on the known protein sequences and facilities, which has the potential to revolutionize drug discovery and the biomedical field. In recent years, deep generative models have been applied to resolve critical problems in the protein field, such as protein design and protein sequence prediction with new state-of-the-art. However, the area of protein design has a variety of specifications, such as datasets and evaluation metrics, making it hard to validate and compare performance differences between methods. Therefore, we propose a new benchmark and related evaluation metric to help researchers unify the performance metrics of the technique. In this work, we present our dataset, its construction process, and the new associated evaluation metric. Meanwhile, we conduct a detailed review and classification of existing protein design methods. Finally, we compare the performance of existing representative protein design methods on the benchmarking dataset, which could serve as an unbiased reference for the field. This work would be helpful for future protein design methodology development. All the code and data will be available on https://github.com/chq1155/PRIDE_Benchmark_ProteinDesign.",
+      "authors": [
+        "Hu Z",
+        "He D",
+        "Li L",
+        "Cao H",
+        "Jiang W",
+        "Wang S"
+      ],
+      "date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108489/",
+      "doi": "10.1093/gpbjnl/qzag107",
+      "venue": "Genomics, proteomics & bioinformatics",
+      "pmid": "43108489",
+      "id": "doi:10.1093/gpbjnl/qzag107",
+      "tags": [],
+      "score": 13,
+      "pass": true,
+      "category": "tools",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "protein design"
+        ],
+        "method": [
+          "generative model"
+        ],
+        "context": [
+          "benchmark",
+          "dataset",
+          "deep learning"
+        ],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "De novo engineering of moderate-affinity reversible albumin-binding miniproteins for peptide fusion.",
+      "abstract": "We targeted moderate-affinity, reversible albumin binding as a strategy for peptide delivery. We designed three-helix miniproteins to bind domain II of human serum albumin with a structure-guided computational workflow and evaluated the candidates by molecular dynamics simulations. Two designs co-eluted with human serum albumin, and ABD257 was selected for kinetic and functional characterization. Biolayer interferometry showed reversible binding with apparent kinetic dissociation constants of 160 nanomolar (95% confidence interval, 147-173 nanomolar) for human serum albumin and 1.56 micromolar (95% confidence interval, 1.46-1.67 micromolar) for mouse serum albumin. Fusion of ABD257 to a protease-resistant glucagon-like peptide-1 analog retained receptor activation in cells. In mice, the fusion preserved acute glucose-lowering activity and lowered glucose area under the curve from two to five hours compared with the unfused peptide. Reversible albumin binding by ABD257 and sustained glucose lowering by the fusion in mice support further pharmacokinetic evaluation for peptide delivery.",
+      "authors": [
+        "Lee U",
+        "Park M",
+        "Jiao L",
+        "Li L",
+        "Zhang Y",
+        "Bai X"
+      ],
+      "date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43117187/",
+      "doi": "10.1093/protein/gzag035",
+      "venue": "Protein engineering, design & selection : PEDS",
+      "pmid": "43117187",
+      "id": "doi:10.1093/protein/gzag035",
+      "tags": [],
+      "score": 12,
+      "pass": true,
+      "category": "design",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "miniprotein",
+          "miniproteins"
+        ],
+        "method": [],
+        "context": [],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "Sonogenetics Nanomedicine Activates the cGAS-STING Pathway for Immunotherapy of Triple-Negative Breast Cancer.",
+      "abstract": "Due to pronounced tumor heterogeneity and the lack of effective therapeutic options, triple-negative breast cancer (TNBC) remains a formidable clinical challenge for the development of effective medicines. Here, we report a HER3-targeted sonogenetic mechano-immunomodulatory nanoplatform (HSMIN-LNP), achieving integrated synergistic therapy for TNBC. HSMIN-LNP employs a de novo AI-designed HER3-targeting miniprotein (HTIM) and co-delivers the TRPV4 (mechanosensory) plasmid together with an NFAT-promoted IL-15 gene. The results demonstrated that HTIM directly bound and suppressed HER3 signaling, inhibiting the downstream PI3K/AKT/mTOR pathway. This process markedly impaired tumor cell migratory capacity. The NPs also exhibited a uniform and stable nanostructure with high plasmid encapsulation efficiency and enabled ultrasound (US)-triggered local IL-15 induction through TRPV4-mediated Ca 2+ /NFAT signaling. Mechanistically, US-activated TRPV4 further elicited pronounced Ca 2+ overload, reactive oxygen species accumulation, mitochondrial damage, and apoptosis in tumor cells. It simultaneously activated cGAS-STING-dependent inflammatory and interferon signaling pathways, thereby contributing to tumor cell death and immune-associated antitumor responses. In vivo studies further verified that HSMIN-LNP significantly enhanced dendritic cell maturation, NK cell and CD8 + T cell responses, as well as memory T cell formation. Collectively, this study provides a promising avenue for integrated precision therapy of TNBC.",
+      "authors": [
+        "Song J",
+        "Liu Y",
+        "Zhao S",
+        "Zhu C",
+        "Guo H",
+        "Chang J"
+      ],
+      "date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42750211/",
+      "doi": "10.1002/advs.77817",
+      "venue": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "pmid": "42750211",
+      "id": "doi:10.1002/advs.77817",
+      "tags": [],
+      "score": 12,
+      "pass": true,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "miniprotein"
+        ],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "Structural and Stability Analysis of de Novo Designed Proteins Incorporating a Plant Self-Incompatibility Motif.",
+      "abstract": "Artificial protein design enables the creation of stable scaffolds beyond those evolved in nature. Incorporation of native functional motifs into de novo scaffolds provides a promising strategy to mimic natural interactions while altering structural frameworks. Here, we designed de novo S-locus Protein 11 (SP11)-like proteins by incorporating a key feature of the Brassica pollen determinant SP11, which mediates self-incompatibility through specific interaction with the pistil determinant S receptor kinase (SRK). The designed proteins included the six-amino-acid SRK-binding motif from native SP11 but lacked all disulfide bonds characteristic of the plant defensin-like fold. Three variants (SP11-A, SP11-B, SP11-C) were designed using Rosetta and ProteinMPNN sequence optimization and expressed in Escherichia coli . SP11-A and SP11-B were purified and analyzed by circular dichroism spectroscopy. SP11-A exhibited exceptional thermal and chemical stability, demonstrating the robustness of the artificial scaffold, while SP11-B had lower stability and displayed biphasic chemical unfolding behavior. The crystal structures of SP11-A in two space groups were determined at 1.50 and 2.10 Å resolution. Notably, the region derived from the native SP11 sequence exhibited two alternative main chain conformations, indicating that incorporation of the natural motif introduced local conformational frustration. Molecular dynamics analysis suggested that the two alternative main chain conformations remain kinetically stable within the 100 ns simulation timescale, without direct interconversion.",
+      "authors": [
+        "Miyoshi H",
+        "Sakuma K",
+        "Moriwaki Y",
+        "Aoyama N",
+        "Kashima T",
+        "Terada T"
+      ],
+      "date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42499170/",
+      "doi": "10.1002/prot.70162",
+      "venue": "Proteins",
+      "pmid": "42499170",
+      "id": "doi:10.1002/prot.70162",
+      "tags": [],
+      "score": 12,
+      "pass": true,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2",
+        "P1"
+      ],
+      "reasons": {
+        "core": [
+          "protein design",
+          "de novo design"
+        ],
+        "method": [],
+        "context": [],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "Physics-Based Energy Functions for Computational Protein Design.",
+      "abstract": "Computational protein design (CPD) aims to conceive new proteins or modify existing ones to achieve a functional or structural goal, using numerical methods. Among the various branches of CPD, one consists in predicting sequences given a protein backbone. This is known as the inverse folding problem. It has been particularly fruitful over the last 40 years, has given rise to numerous methodological approaches, and has obtained experimental successes, such as the design of new folds and new enzymatic functions. One criterion for distinguishing between the methods proposed to tackle this problem is the scoring or energy function, which enables different possible sequences and conformations to be compared quantitatively. A traditional classification of scoring functions distinguishes between statistical, empirical, and physics-based approaches. Recent developments in CPD have brought to the fore new approaches based on deep learning. Improvements in prediction performance are undeniable. However, physics-based methods retain advantages due to their greater explanatory power and independence from a training dataset. We review here CPD works that have been using physics-based energy functions and discuss their interests and perspectives.",
+      "authors": [
+        "Gaillard T"
+      ],
+      "date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42297629/",
+      "doi": "10.1002/prot.70147",
+      "venue": "Proteins",
+      "pmid": "42297629",
+      "id": "doi:10.1002/prot.70147",
+      "tags": [],
+      "score": 12,
+      "pass": true,
+      "category": "methods",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "protein design"
+        ],
+        "method": [
+          "inverse folding"
+        ],
+        "context": [
+          "dataset",
+          "deep learning"
+        ],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceLabel": "arXiv",
+      "type": "preprint",
+      "title": "Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction",
+      "abstract": "Understanding and predicting protein fitness is central to basic biology and protein design. In nature, protein fitness landscapes are probed by random mutations, genetic drift, and selection. Experimentally, deep mutational scanning maps local fitness landscapes under controlled conditions. Protein language models provide a computational route for estimating hidden regions of these landscapes. Masked-token objectives are well suited for modeling amino acid substitutions, whereas insertions and deletions are challenging to represent as they alter sequence length. We show that continued training of a protein language model with a new permuted homologous sequence-to-sequence denoising objective substantially improves zero-shot variant effect prediction on the ProteinGym benchmarks relative to baseline ProtT5. For substitutions, the Spearman correlation increased from 0.397 to 0.432, surpassing the strongest single-sequence model, ESM2 at 0.414. Gains were even more pronounced for indels, increasing from 0.215 to 0.491, falling short of the best predictor, PoET at 0.517, while outperforming it in 7 out of 11 subcategories.",
+      "authors": [
+        "Saar Shoer",
+        "Etowah Adams",
+        "Robert Steele",
+        "Mohammed AlQuraishi"
+      ],
+      "date": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.04304v1",
+      "venue": "arXiv",
+      "arxivId": "2612.04304v1",
+      "id": "url:https://arxiv.org/abs/2612.04304v1",
+      "tags": [],
+      "score": 11,
+      "pass": true,
+      "category": "methods",
+      "projectsSuggested": [
+        "P2",
+        "P1"
+      ],
+      "reasons": {
+        "core": [
+          "protein design"
+        ],
+        "method": [
+          "language model"
+        ],
+        "context": [
+          "benchmark"
+        ],
+        "venue": "arxiv (+1)",
+        "source": "arxiv (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceLabel": "arXiv",
+      "type": "preprint",
+      "title": "EbX: Explanation-Guided Acquisition for Active Learning under Expensive Oracles",
+      "abstract": "In many real-world search problems, obtaining ground-truth labels is expensive. Biological sequence design is one such problem, where the positions governing function are often unknown a priori. Although general active learning methods apply to this setting, the leading approaches on protein design benchmarks rely on hand-designed, domain-specific features. We introduce ExploreByExplaining (EbX), a learned alternative to the alanine scan used by SILO, the strongest method in our comparison. Viewing this scan as a removal-based explanation, EbX replaces its application-specific alanine substitutions with Shapley-based attribution from a learned, mask-aware model. Across 8 protein environments and 11 baselines, without additional hyperparameter tuning, EbX significantly improves on SILO in 3 environments, with significant deterioration in none, for both the best proposed fitness and the mean fitness of the top 100 proposed sequences. A learned, residue-independent removal-based score is therefore a valid replacement for protein-specific alanine scanning, and needs no predefined replacement residue.",
+      "authors": [
+        "Yannick Vogt",
+        "Kiana Farhadyar",
+        "Mehdi Naouar",
+        "Maria Kalweit",
+        "Gabriel Kalweit"
+      ],
+      "date": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.03643v1",
+      "venue": "arXiv",
+      "arxivId": "2612.03643v1",
+      "id": "url:https://arxiv.org/abs/2612.03643v1",
+      "tags": [],
+      "score": 11,
+      "pass": true,
+      "category": "methods",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "protein design"
+        ],
+        "method": [
+          "sequence design"
+        ],
+        "context": [
+          "benchmark"
+        ],
+        "venue": "arxiv (+1)",
+        "source": "arxiv (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "Integrated deep learning and multi-scale modeling for the discovery of pan-genotypic HCV NS5B polymerase inhibitors.",
+      "abstract": "Chronic Hepatitis C Virus (HCV) infection remains a significant global health challenge, necessitating the development of pan-genotypic inhibitors to overcome the limitations of genotype-specific therapies. The NS5B RNA-dependent RNA polymerase, particularly its conserved Palm II region, is a promising target for such broad-spectrum antivirals. In this study, we integrated advanced deep learning and multi-scale computational approaches to design novel pan-genotypic HCV NS5B inhibitors. First, we employed AlphaFold3 to predict the high-resolution structures of NS5B polymerase from genotypes with previously unresolved crystal structures (GT3a, GT3b, GT6a, GT7a, and GT8a), establishing a robust structural database refined by 100 ns molecular dynamics (MD) simulations. Concurrently, the DrugEx algorithm, a multi-objective reinforcement learning-based molecular generator, was used for de novo design, yielding 42,257 novel chemical entities. Subsequent multi-step virtual screening, molecular docking, and 300 ns MD simulations identified four hit compounds (01, 07, 18, 59) that demonstrated promising computational binding profiles and pan-genotypic coverage compared to the positive control BMS-986,139. These compounds exhibited excellent stability in complex with NS5B across ten genotypes, as evidenced by low RMSD fluctuations. MM/GBSA binding free energy calculations and hydrogen bond analysis revealed key interaction mechanisms, including dynamic hydrogen bonding with Tyr448 and strong electrostatic contributions from Arg200, which underpin their broad-spectrum efficacy. Further",
+      "authors": [
+        "Han D",
+        "Liu F",
+        "Peng X",
+        "Wang Y",
+        "Shi Z",
+        "Xue Y"
+      ],
+      "date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42435189/",
+      "doi": "10.1007/s11030-026-11633-z",
+      "venue": "Molecular diversity",
+      "pmid": "42435189",
+      "id": "doi:10.1007/s11030-026-11633-z",
+      "tags": [],
+      "score": 11,
+      "pass": true,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2",
+        "P1"
+      ],
+      "reasons": {
+        "core": [
+          "de novo design"
+        ],
+        "method": [
+          "reinforcement learning"
+        ],
+        "context": [
+          "deep learning"
+        ],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Key determinants of T cell epitope recognition revealed by TCR specificity profiles",
+      "abstract": "Abstract Interactions between T-cell receptors (TCRs) and antigenic peptides presented on major histocompatibility complex (MHC) molecules are central to the immune recognition of infected and malignant cells. The complexity of the TCR sequence space, the flexibility of the TCR–epitope interface and the lack of a standardized framework to visualize TCR specificity have hindered a comprehensive understanding of the principles governing TCR–epitope recognition across a broad range of epitopes. Here we introduce TCR specificity profiles (TSPs), a fully interpretable probabilistic framework that captures fundamental properties distinguishing epitope-specific from baseline TCR repertoires. We demonstrate that TSPs unravel key determinants of TCR–epitope recognition specificity. By identifying and analyzing thousands of TCRs recognizing multiple epitope variants, we show that TSPs can predict cross-reactivity and reveal how TCR specificity evolves with epitope sequence, binding mode and MHC restriction. TSPs further show how AlphaFold3 can help decipher key determinants of TCR recognition specificity for some epitopes.",
+      "authors": [
+        "Yan Liu",
+        "Giancarlo Croce",
+        "Daniel M. Tadros",
+        "Dana Léa Moreno",
+        "Alexandra Michel",
+        "Anne-Christine Thierry"
+      ],
+      "date": "2026-12-01",
+      "url": "https://doi.org/10.1038/s41592-026-03328-y",
+      "doi": "10.1038/s41592-026-03328-y",
+      "venue": "Nature Methods",
+      "id": "doi:10.1038/s41592-026-03328-y",
+      "tags": [],
+      "score": 11,
+      "pass": true,
+      "category": "design",
+      "projectsSuggested": [
+        "P2",
+        "P1"
+      ],
+      "reasons": {
+        "core": [
+          "epitope"
+        ],
+        "method": [],
+        "context": [],
+        "venue": "nature methods (+4)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "Unconditional de novo generation and functional validation of synthetic promoters with a diffusion model.",
+      "abstract": "Generative neural networks enable de novo design of synthetic genetic elements. Here, we present DiPro, an unconditional diffusion model that learns E. coli promoter features to generate novel sequences without conditional input. DiPro directly generates 50-bp promoter sequences from Gaussian noise using a time-conditioned Transformer denoiser, without auxiliary discriminators or recognizers. DiPro accurately recapitulates natural promoter statistics, including sequence motifs, k-mer spectra, conserved -35/-10 spacing (16-18 bp). Over 90% of generated sequences were classified as real promoters by an independent recognizer, indicating high structural fidelity. To design stationary-phase-specific promoters, generation was guided by inpainting randomly masked regions (three non-overlapping 6-mers, 18 bp) within sigma38-associated (σ 38 ) seed sequences, yielding 5000 candidates while preserving global promoter architecture. Bayesian classification resolved these sequences into three distinct clusters with divergent -35/-10 composition and motif conservation. Experimentally, 81.6% of tested promoters exhibited stationary-phase activity, with the strongest variant reaching 79.6% of the activity of the constitutive promoter J23119. Promoters displayed distinct activation timing, reflecting heterogeneous stress responses. As a proof-of-concept, selected promoters were used to drive a lysis protein, achieving phase-specific and tunable cell lysis that matched promoter activation timing, with early-phase promoters reducing culture density to an optical density at 600 nm of approxim",
+      "authors": [
+        "Lin C",
+        "Zhu Z",
+        "Wang X",
+        "Wang Y"
+      ],
+      "date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42212299/",
+      "doi": "10.1016/j.synbio.2026.04.023",
+      "venue": "Synthetic and systems biotechnology",
+      "pmid": "42212299",
+      "id": "doi:10.1016/j.synbio.2026.04.023",
+      "tags": [],
+      "score": 10,
+      "pass": true,
+      "category": "tools",
+      "projectsSuggested": [
+        "P2",
+        "P1"
+      ],
+      "reasons": {
+        "core": [
+          "de novo design"
+        ],
+        "method": [
+          "diffusion"
+        ],
+        "context": [],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceLabel": "arXiv",
+      "type": "preprint",
+      "title": "Probabilistic Output-Space Multimodal Alignment for Biological Foundation Models",
+      "abstract": "Masked language modeling (MLM) has transformed biological sequence modeling by learning conditional token distributions. However, continuous biological measurements are often modeled through pointwise regression or numerical tokenization, limiting structured probabilistic inference. We introduce Probabilistic Output-Space Multimodal Alignment (POMA), a framework that unifies categorical MLM and mean squared error as special cases of a generalized masked likelihood objective over native observation spaces. By retaining predictive distributions, POMA connects heterogeneous pretrained foundation models through unit-invariant, reference-centered likelihood ratios. The statistical structure of these distributions naturally enables correlation-aware scoring, analytical conditioning, and Bayesian evidence propagation across biological candidates, supporting concurrent prediction, experimental acquisition, and property-conditioned generation. Extensive evaluations across molecules, spectroscopy, protein engineering, antibody design, single-cell multi-omics, and regulatory genomics demonstrate the versatility of this framework. POMA thus establishes native predictive distributions as a reusable interface for multimodal probabilistic reasoning and uncertainty-aware biological discovery.",
+      "authors": [
+        "Aurelien Pelissier"
+      ],
+      "date": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.40569v1",
+      "venue": "arXiv",
+      "arxivId": "2611.40569v1",
+      "id": "url:https://arxiv.org/abs/2611.40569v1",
+      "tags": [],
+      "score": 10,
+      "pass": true,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2",
+        "P1"
+      ],
+      "reasons": {
+        "core": [
+          "antibody design"
+        ],
+        "method": [
+          "language model"
+        ],
+        "context": [],
+        "venue": "arxiv (+1)",
+        "source": "arxiv (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "uSort-M: Scalable Isolation of User-Defined Sequences from Diverse Pooled Libraries.",
+      "abstract": "Advances in high-throughput sequencing and computational protein design are expanding the catalog of known protein sequences far more rapidly than they can be functionally characterized, which often requires isolating individual DNA variants prior to a downstream assay. While obtaining large, pooled libraries has become commonplace, \"parsing\" the genes within these pools to yield physically isolated, sequence-verified constructs has increasingly represented a bottleneck. Here we develop user-defined Sorted Mutants (uSort-M) for the rapid and scalable isolation of desired DNA variants from widely available pooled DNA libraries. To demonstrate the uSort-M pipeline, we first parsed a 328-member scanning mutagenesis library of a ∼100-residue enzyme. Direct comparison between short-read and long-read sequencing demonstrated that both methods resolve variants with high fidelity, enabling recovery of 96% of desired library members by sorting eight 384-well plates at fivefold lower cost than traditional synthesis. We then demonstrated uSort-M's generalizability to complex libraries by parsing a sequence- and length-diverse 500-member library, recovering 88% of variants from shallow oversampling (<4-fold). Simulating each step in the workflow reproduced the observed recovery from measured library and sorting parameters alone, allowing us to predict the sampling depth needed for libraries containing thousands of sequences. To facilitate adoption, we package these simulations alongside data analysis and workflow management tools in an open-source Python toolkit. uSort-M provides a cos",
+      "authors": [
+        "Olivas MB",
+        "Almhjell PJ",
+        "Brixi LK",
+        "Shanahan JD",
+        "Fordyce PM"
+      ],
+      "date": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43122655/",
+      "doi": "10.1021/acssynbio.6c00404",
+      "venue": "ACS synthetic biology",
+      "pmid": "43122655",
+      "id": "doi:10.1021/acssynbio.6c00404",
+      "tags": [],
+      "score": 9,
+      "pass": true,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2",
+        "P1"
+      ],
+      "reasons": {
+        "core": [
+          "protein design"
+        ],
+        "method": [],
+        "context": [
+          "open-source",
+          "high-throughput"
+        ],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "Generative Adversarial Networks for Omics Data: An Overview and Future Directions for Livestock Applications.",
+      "abstract": "Generative adversarial networks (GANs) are artificial intelligence models designed to generate novel data that is indistinguishable from real data. Originally developed to generate images to complement existing datasets and create more diverse samples, GAN-based data can enhance downstream analysis for machine learning and deep learning applications. GAN-based approaches are also versatile and suitable for augmenting omics data, improving downstream analyses such as genotype prediction, biomarker detection, and protein de novo design. In addition, GANs can preserve and reconstruct genomic regions under selective pressure, increase sample sizes from underrepresented groups, and mitigate class imbalance effects in genomic analyses, transcriptomics, and single-cell omics. Recent work also demonstrates that GAN-generated data can support privacy-preserving data sharing and the design of novel biological sequences and proteins. This literature review presents the foundational concepts of GANs, explores diverse applications across omics fields, and highlights novel opportunities for applying GAN approaches in livestock genomics.",
+      "authors": [
+        "Vargas EC",
+        "Bresolin T"
+      ],
+      "date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42946016/",
+      "doi": "10.1002/age.70226",
+      "venue": "Animal genetics",
+      "pmid": "42946016",
+      "id": "doi:10.1002/age.70226",
+      "tags": [],
+      "score": 9,
+      "pass": true,
+      "category": "design",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "de novo design"
+        ],
+        "method": [],
+        "context": [
+          "dataset",
+          "deep learning"
+        ],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Axonal biomechanics regulates interstitial fluid and solute transport in brain white matter",
+      "abstract": "Abstract Impaired interstitial fluid transport is increasingly implicated in neurodegenerative disease and therapeutic failure, yet its mechanistic basis remains poorly understood. Here, we present a multiscale framework that enables in vivo prediction of interstitial transport in ovine brain white matter by integrating high-resolution cytoarchitectural imaging, fluid-neuron interaction modelling, brain biomechanics, and MRI-based validation in a gyrencephalic large-animal model. We demonstrate that axonal deformability and microstructural alignment regulate convective transport pathways in white matter, and that carefully considering these factors enables accurate prediction of the spatial and temporal distribution of infused MRI tracers in ovine brains in vivo. This study establishes a mechanistic link between axonal mechanics and interstitial solute movement, highlighting how neuronal-scale mechanics shape transport in white matter and providing biomechanical insights into the ongoing debate over convection- versus diffusion-dominated transport in the brain. The framework also provides a quantitative foundation for optimising convection-enhanced drug delivery in white matter and establishes a mechanistic basis for future investigations into how tissue mechanics and microstructure may contribute to impaired interstitial transport in neurological disorders.",
+      "authors": [
+        "Tian Yuan",
+        "Nicolò Pecco",
+        "Wenbo Zhan",
+        "Valentina Pieri",
+        "Stefano Galvan",
+        "Riccardo Secoli"
+      ],
+      "date": "2026-12-05",
+      "url": "https://doi.org/10.1038/s41467-026-78737-w",
+      "doi": "10.1038/s41467-026-78737-w",
+      "venue": "Nature Communications",
+      "id": "doi:10.1038/s41467-026-78737-w",
+      "tags": [],
+      "score": 8,
+      "pass": true,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P1"
+      ],
+      "reasons": {
+        "core": [],
+        "method": [
+          "diffusion"
+        ],
+        "context": [],
+        "venue": "nature communications (+3)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "Starch-derived oligosaccharides as prebiotics in innovative functional foods.",
+      "abstract": "Driven by the escalating demand for innovative functional foods, starch-derived oligosaccharides (SDOs), particularly low-degree-of-polymerization fractions, have emerged as prominent functional carbohydrates, with selected SDO fractions exhibiting prebiotic properties. Their digestive behavior and gut microbial utilization depend strongly on degree of polymerization, glycosidic linkage, and molecular structure. Findings from in vitro and cell-based studies, animal models, and selected human intervention trials further indicate structure-dependent microbial and physiological responses. Herein, the structural characteristics, underlying prebiotic mechanisms, and traditional biocatalytic synthesis strategies of diverse SDOs are systematically summarized and discussed. Currently, enzymatic transglycosylation dominates the industrial production of SDOs; however, this process is fundamentally bottlenecked by the inherent hydrolytic propensity and poor regioselectivity of wild-type glycosidases or transglycosidases, leading to heterogeneous product profiles and limited thermodynamic yields. To overcome these natural biocatalytic constraints, customizing robust enzymes via artificial intelligence (AI) and computational structural redesign has become an important research direction. By integrating deep learning algorithms with structure-based de novo design and multidimensional kinetic prediction, the architecture of native catalytic clefts can be rationally remodeled. Such computational strategies facilitate favorable orientation of carbohydrate acceptor substrates and enhance tra",
+      "authors": [
+        "Liu X",
+        "Tang J",
+        "Song X",
+        "Jia X",
+        "Deng W",
+        "Tang M"
+      ],
+      "date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42914284/",
+      "doi": "10.1016/j.foodres.2026.120866",
+      "venue": "Food research international (Ottawa, Ont.)",
+      "pmid": "42914284",
+      "id": "doi:10.1016/j.foodres.2026.120866",
+      "tags": [],
+      "score": 8,
+      "pass": true,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "de novo design"
+        ],
+        "method": [],
+        "context": [
+          "deep learning"
+        ],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "Artificial Intelligence and Machine Learning in Protein Research: Transforming Structural Biology, Drug Discovery, and Precision Medicine.",
+      "abstract": "Proteins are fundamental biomolecules governing nearly all biological processes, including catalysis, signaling, transport, and immune responses. Traditional protein research methodologies, although powerful, are often labor-intensive, time-consuming, and expensive. The emergence of Artificial Intelligence (AI) and Machine Learning (ML) has substantially expanded the computational approaches available for protein research by enabling rapid prediction, analysis, and engineering of protein structures and functions. Advanced computational models now facilitate protein folding prediction, functional annotation, interaction mapping, biomarker discovery, and therapeutic protein design with unprecedented accuracy. Landmark developments such as AlphaFold have demonstrated the transformative potential of deep learning in structural biology. AI-driven approaches are increasingly integrated into drug discovery pipelines, precision medicine, synthetic biology, and proteomics. This narrative review explores the principles, methodologies, applications, advantages, challenges, and future perspectives of AI and ML in protein research, emphasising their role in accelerating biomedical innovation and next-generation therapeutic development.",
+      "authors": [
+        "Prasad NK",
+        "Pal Y",
+        "Parihar SS",
+        "Negi D",
+        "Saxena S",
+        "Pal RS"
+      ],
+      "date": "2026-11-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106262/",
+      "doi": "10.1007/s10930-026-10368-y",
+      "venue": "The protein journal",
+      "pmid": "43106262",
+      "id": "doi:10.1007/s10930-026-10368-y",
+      "tags": [],
+      "score": 8,
+      "pass": true,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "protein design"
+        ],
+        "method": [],
+        "context": [
+          "deep learning"
+        ],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "NLA proteins: master regulators that integrate nutrient homeostasis, stress adaptation, and plant development.",
+      "abstract": "As sessile organisms, plants rely on intricate molecular regulatory networks to navigate complex, fluctuating environments and diverse stress conditions. Nitrogen Limitation Adaptation (NLA), a RING-type ubiquitin ligase harboring an SPX domain, has emerged as a central hub integrating plant responses with nutrient availability, pathogen attack, and cold stress. This review provides a systematic overview of the structural features of NLA, with a particular focus on the regulatory role of inositol pyrophosphates (PP-InsPs) in plant phosphorus status signaling. We highlight the core functions of NLA in maintaining nitrogen-phosphorus homeostasis and mediating the crosstalk between nutrient status and immune defense. A key mechanism we discuss is the role of maize ZmNLA in 'cold-phosphorus' trade-off, whereby ZmNLA activates jasmonate signaling to enhance cold tolerance by mediating the ubiquitination and degradation of the signaling repressor ZmJAZ11, while simultaneously restricting phosphate uptake via targeting the phosphate transporter ZmPT4. Notably, the ZmNLAΔ12 variant, which has an impaired PP-InsP-binding site, functionally uncouples this trade-off through structure-guided protein design. Finally, we propose future research directions and discuss the potential for breeding new crop varieties with enhanced stress adaptation and improved nutrient-use efficiency.",
+      "authors": [
+        "Wu T",
+        "Yang Z",
+        "Kant S",
+        "Shi L",
+        "Hu C"
+      ],
+      "date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42758213/",
+      "doi": "10.1093/jxb/erag476",
+      "venue": "Journal of experimental botany",
+      "pmid": "42758213",
+      "id": "doi:10.1093/jxb/erag476",
+      "tags": [],
+      "score": 7,
+      "pass": false,
+      "category": "commentary",
+      "projectsSuggested": [
+        "P2",
+        "P1"
+      ],
+      "reasons": {
+        "core": [
+          "protein design"
+        ],
+        "method": [],
+        "context": [],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Engineered protein circuits for cancer therapy",
+      "abstract": "A central challenge in cancer therapy is selectively killing cancer cells while minimizing resistance. Here, we engineered modular protease-based protein circuits that can sense mutant RAS and conditionally activate cell death. The circuits were delivered transiently as mRNA in lipid nanoparticles and selectively eliminated RAS-mutant cancer cells in culture and in vivo. Compared to RAS inhibitors, circuits killed cancer cells independently of oncogene addiction, achieved potent cytotoxicity rather than cytostasis, and functioned at low RAS occupancy through catalysis rather than stoichiometric inhibition. Circuits also acquired minimal resistance under prolonged selection, while remaining potent against prevalent drug-resistance mechanisms. Together, these results establish design principles for engineering therapeutic protein circuits and highlight their potential to overcome longstanding limitations of existing therapeutic modalities.",
+      "authors": [
+        "Andrew C. Lu",
+        "Lukas Moeller",
+        "Stephen Moore",
+        "Kevin Ho",
+        "Victoria Tobin",
+        "Albert Qiang"
+      ],
+      "date": "2026-12-03",
+      "url": "https://doi.org/10.1126/science.ady7257",
+      "doi": "10.1126/science.ady7257",
+      "venue": "Science",
+      "id": "doi:10.1126/science.ady7257",
+      "tags": [],
+      "score": 7,
+      "pass": false,
+      "category": "experiments",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Chiral tertiary alcohols and epoxides from asymmetric C–H activation of α-oxy amides",
+      "abstract": "The stereoselective construction of tertiary alcohols remains a fundamental challenge. Here, we present a versatile carbon–hydrogen (C–H) activation platform that enables enantioselective synthesis of diverse chiral tertiary alcohols from a strategic scaffold. Using a single privileged chiral palladium (Pd) catalyst, seven enantioselective desymmetrizing transformations were developed for simple amides with an α - carbon bearing two methyl groups and an ether or free hydroxyl: β-C–H-arylation, -cyclization, -olefination, -fluorination, -carbonylation, and -nitrooxylation as well as C–H-epoxidation. Experimental and computational studies suggest that the interaction of an oxygen atom on the ligand backbone with the Pd(II) center was crucial for both the reactivity and enantioselectivity. Sequential stereoselective C–H activation reactions at both methyl groups in a combinatorial manner produced chiral tertiary alcohols with all three carbon substituents functionalized independently.",
+      "authors": [
+        "Peng Lu",
+        "Zihan Li",
+        "Yuxin Ouyang",
+        "Xinglong Zhang",
+        "Jin-Quan Yu"
+      ],
+      "date": "2026-12-03",
+      "url": "https://doi.org/10.1126/science.aeh7574",
+      "doi": "10.1126/science.aeh7574",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aeh7574",
+      "tags": [],
+      "score": 7,
+      "pass": false,
+      "category": "tools",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Practical synthesis of chetomin-type alkaloids",
+      "abstract": "The fungal natural product (+)-chetomin is a bis-epidithiodiketopiperazine (ETP) alkaloid studied for its anticancer therapeutic potential. It is the defining member of the chetomin-type family, which includes some of the most complex ETP derivatives known. This class has long resisted chemical synthesis, limiting the development of improved analogs and conjugates. We report a gram-scale synthesis of (+)-chetomin in 11 steps and 19% overall yield. The synthesis relies on a carbon-hydrogen disulfenylation of triketopiperazines that overcomes intrinsic stereochemical bias in the chetomin framework and installs all requisite sulfur atoms in a single operation. This advance provides concise access to skeletally altered analogs of chetomin with enhanced potency and to the intricate chaetocochins A to C, establishing a practical platform for systematic exploration of structure and function in complex ETP architectures.",
+      "authors": [
+        "Jian Liu",
+        "Robin Ekberg",
+        "Hugo Talbot",
+        "Mattias Belting",
+        "Daniel Strand"
+      ],
+      "date": "2026-12-03",
+      "url": "https://doi.org/10.1126/science.aei2385",
+      "doi": "10.1126/science.aei2385",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aei2385",
+      "tags": [],
+      "score": 7,
+      "pass": false,
+      "category": "experiments",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Cephalopod brain expansion is driven by neurogenic organs outside the central nervous system",
+      "abstract": "Posthatching, squid and octopus brains can grow more than a thousandfold in a matter of weeks. We identify neural progenitors located outside the brain in specialized tissues, the most prominent of which are located adjacent to the eyes. Targeted spatial transcriptomics reveals a heterogeneous population of neural stem cells and progenitors within these tissues. We identify migratory routes that allow neuroblasts to populate lobes in the brain adjacent to the neuropil, creating an oldest-out layering of cell bodies within individual brain regions. Functional manipulation confirms that these tissues are both required and sufficient for proper neurogenesis posthatching. This finding reveals cephalopod-specific neurogenic tissues driving the development of the largest invertebrate nervous system and provides a heterodox model for understanding how newborn neurons integrate into complex brains.",
+      "authors": [
+        "Jessica Stock",
+        "Alyson M. Hally",
+        "Chaichontat Sriworarat",
+        "Ryan Palaganas",
+        "Julia Lucey",
+        "Gul Dolen"
+      ],
+      "date": "2026-12-03",
+      "url": "https://doi.org/10.1126/science.aee8374",
+      "doi": "10.1126/science.aee8374",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aee8374",
+      "tags": [],
+      "score": 7,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Genomic insights into population dynamics at the agropastoral crossroads of East Eurasia",
+      "abstract": "Interactions between mobile pastoralists and settled farmers made the Gansu-Qinghai region a major crossroads of East Eurasia. We generated genome-wide data from 369 ancient individuals spanning 3000 years to reconstruct its demographic history. Bronze Age populations were genetically heterogeneous, with a tripartite ancestral structure involving middle Yellow River farmers, Tibetan Plateau highlanders, and Ancient Northeast Asian–related populations. During the Iron Age, nomadic and farming communities followed contrasting demographic trajectories: Nomadic groups incorporated increasing eastern steppe–related ancestry while retaining local Bronze Age ancestry, whereas agricultural populations maintained strong continuity with the middle Yellow River agricultural tradition. Historical populations became increasingly interconnected while retaining signatures of local ancestry. These findings show that ecological frontiers fostered genetically differentiated yet interconnected populations in northern East Asia.",
+      "authors": [
+        "Xiaolu Mao",
+        "Xiaomin Yang",
+        "Hongwei Hou",
+        "Yun Liang",
+        "Ruilin Mao",
+        "Liang Chen"
+      ],
+      "date": "2026-12-03",
+      "url": "https://doi.org/10.1126/science.aeb5120",
+      "doi": "10.1126/science.aeb5120",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aeb5120",
+      "tags": [],
+      "score": 7,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "De Novo Design of Single-Crystalline Peptide Frameworks Enables Structure-Encoded Molecular Recognition.",
+      "abstract": "Molecular recognition by proteins underlies many biological processes and depends on the precise spatial organization of functional residues within well-defined binding pockets. Synthetic peptide assembly, however, is frequently biased toward anisotropic fibrillar or other low-dimensional morphologies, owing in part to the directional nature of peptide hydrogen-bonding networks, which can hinder the formation of ordered, structurally encoded binding cavities with biomimetic recognition properties. Here we show that coordination-driven β-sheet reprogramming overcomes this constraint by redirecting peptide assembly into single-crystalline peptide frameworks. Through de novo peptide design, we incorporate tyrosine, a residue that often plays a key role in protein molecular recognition, as a functional side chain, while metal-peptide connectivity suppresses fibrillar growth and decouples backbone packing from side-chain organization, thereby orienting tyrosine residues along internal channel surfaces to generate chiral recognition environments. The resulting frameworks exhibit high chemical and mechanical robustness, allow the spatial organization of tyrosine residues to be resolved crystallographically, and display excellent stereoselective recognition performance toward structurally complex glucocorticoids and chiral pharmaceuticals. Molecular dynamics simulations suggest that tyrosine residues dynamically interact with guest molecules during recognition. Our findings provide a design principle for constructing crystalline peptide frameworks with biomimetic molecular recognit",
+      "authors": [
+        "Yao R",
+        "Ye J",
+        "Liu Y",
+        "Qiao L",
+        "Wu Y",
+        "Li Z"
+      ],
+      "date": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123079/",
+      "doi": "10.1021/jacs.6c18843",
+      "venue": "Journal of the American Chemical Society",
+      "pmid": "43123079",
+      "id": "doi:10.1021/jacs.6c18843",
+      "tags": [],
+      "score": 7,
+      "pass": false,
+      "category": "design",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "de novo design"
+        ],
+        "method": [],
+        "context": [],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Evidence of abiotic phosphorylation in samples from asteroid Bennu",
+      "abstract": "Abstract Phosphoester linkages (C–O–P) are integral structures in genetic and metabolic functions of terrestrial life 1 . So far, no traces of abiotically formed phosphoesters have been detected on Earth or in extraterrestrial materials, and it remains unknown how phosphoesters became used in biology. Samples returned from the asteroid (101955) Bennu contain diverse organic molecules 2 and soluble phosphates 3 , providing an opportunity to investigate abiotic formation of organophosphorus compounds. Here we report the detection of methyl (CH 3 –) and ethyl (C 2 H 5 –) phosphoester compounds in Bennu samples at concentrations of about 30–200 pmol g −1 . A sample of ‘mottled’ Bennu material 3,4 contains more abundant phosphoester compounds than homogenized aggregate (unsorted) material. Evaporation of phosphate-rich fluids 5 containing organic molecules 2 in the parent body of Bennu could have driven the formation of phosphoesters. Laboratory experiments support the dehydration-driven formation of methyl phosphates from inorganic phosphates and methanol under aqueous conditions. This formation process is consistent with previously proposed reactions for prebiotic phosphoester formation on the early Earth. The detection of phosphoesters in Bennu samples provides evidence of abiotic phosphorylation in nature.",
+      "authors": [
+        "Yuta Hirakawa",
+        "Yoshinori Takano",
+        "Toshiki Koga",
+        "Yoshihiro Furukawa",
+        "Yasuhiro Oba",
+        "Hiroshi Naraoka"
+      ],
+      "date": "2026-12-02",
+      "url": "https://doi.org/10.1038/s41586-026-11329-2",
+      "doi": "10.1038/s41586-026-11329-2",
+      "venue": "Nature",
+      "id": "doi:10.1038/s41586-026-11329-2",
+      "tags": [],
+      "score": 7,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature (+5)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "Template-assisted design of a synthetic peptide from desert truffle Tirmania pinoyi showing antibiofilm activity against Staphylococcus aureus and Candida albicans.",
+      "abstract": "Antimicrobial peptides (AMPs) may be considered a promising alternative to conventional antibiotics for the treatment of infectious diseases to overcome antibiotic resistance spread. Peptide rich crude extract from a desert truffle Tirmania pinoyi had previously shown antimicrobial and antibiofilm properties against pathogenic bacteria and Candida albicans. This study aimed to assess the antimicrobial and antibiofilm activities of different natural peptides identified from polypeptide rich extract of T. pinoyi and their designed derivatives using in silico tools and artificial intelligence models. A total of ten synthetic modified AMPs, rationally designed through deep-learning model of artificial intelligence, were analyzed in silico and in vitro against a group of reference bacterial strains and Candida albicans. In contrast to polypeptide rich extract, no single natural peptide or derivative showed significant antimicrobial activity in vitro on planktonic cells despite the good predicted activity in silico. However, a synthetic peptide #9d derived from the natural peptide called Tirmaniasin-1, exhibited a promising in vitro inhibitory activity for biofilm formation of Staphylococcus aureus ATCC 25923 and C. albicans ATCC 10231 with Biofilm Inhibition Concentration 50% (BIC50) values equal to 39.7 ࣱg.mL⁻¹ and 31.8 ࣱg.mL⁻¹, respectively. ROS overproduction was observed upon biofilm treatment with #9d. The results of this study provide insights in the use of in silico tools for the de novo design of new potential AMPs starting from underexplored natural sources coupled to i",
+      "authors": [
+        "Parisi F",
+        "Punginelli D",
+        "Catania V",
+        "Lo Re A",
+        "Fiorica C",
+        "Pitarresi G"
+      ],
+      "date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43117004/",
+      "doi": "10.1093/jambio/lxag292",
+      "venue": "Journal of applied microbiology",
+      "pmid": "43117004",
+      "id": "doi:10.1093/jambio/lxag292",
+      "tags": [],
+      "score": 7,
+      "pass": false,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "de novo design"
+        ],
+        "method": [],
+        "context": [],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "Virus-like particle vaccines: from antigen architecture to antigen presentation and adaptive immune responses.",
+      "abstract": "Virus-like particles (VLPs) mimic key structural features of native viruses while lacking a replication-competent viral genome, combining favorable safety with multivalent antigen presentation and strong immunogenicity. Yet, how VLP design influences the quality and persistence of adaptive immunity remains incompletely understood. This review examines relevant literature identified through targeted searches on recent advances in VLP engineering, with emphasis on particle architecture, antigen-display strategies, and structural determinants of immune recognition. We discuss how VLPs facilitate antigen presentation by antigen-presenting cells and shape CD4 + and CD8 + T-cell responses, immune memory, and T follicular helper cell-B-cell interactions within germinal centers. Emerging approaches linking VLP design with humoral and cellular immunity are also considered. The next generation of VLP vaccines will require a transition from empirical enhancement of immunogenicity toward precision engineering of immune responses. A major challenge is to establish robust and transferable structure-immunity relationships while addressing manufacturing feasibility, quality control, potency assessment, and product comparability. Advances in computational protein design, structural biology, and high-dimensional immune profiling are expected to enable increasingly quantitative and mechanism-based optimization of VLP platforms. However, fully predictive control over human immune responses will remain a complex challenge.",
+      "authors": [
+        "Zhang Z",
+        "Zheng H",
+        "Liu L"
+      ],
+      "date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42872591/",
+      "doi": "10.1080/14760584.2026.2746121",
+      "venue": "Expert review of vaccines",
+      "pmid": "42872591",
+      "id": "doi:10.1080/14760584.2026.2746121",
+      "tags": [],
+      "score": 7,
+      "pass": false,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "protein design"
+        ],
+        "method": [],
+        "context": [],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "GANs in Peptide Drug Discovery: From De Novo Design to Multi-Property Optimization and Clinical Translation.",
+      "abstract": "Peptide drugs are vital for treating intractable diseases, yet traditional discovery is limited by huge sequence space and poor pharmacokinetics. Generative Adversarial Networks (GANs) and related variants (CGAN, WGAN-GP, MPOGAN) are increasingly used as auxiliary computational tools for peptide drug discovery, primarily for de novo sequence exploration and multi-property optimization of antimicrobial, antiviral and anticancer peptides. Reported gains in predicted activity or novelty are study-specific and frequently remain limited to in silico evaluation or early in vitro assays. This review summarizes GAN architectures, database foundations, and diverse applications; discusses major limitations, including multi-label data scarcity and property trade-offs; and proposes future directions, including LLM-assisted annotation and closed-loop AI-experimental platforms. It aims to organize current evidence for AI-driven peptide design, emphasize methodological and translational limitations, and outline a realistic pathway toward clinical translation.",
+      "authors": [
+        "Chu Y",
+        "Zhang S",
+        "Pan B",
+        "Zhang Q",
+        "Zhou X",
+        "Liu Y"
+      ],
+      "date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42671526/",
+      "doi": "10.1007/s12602-026-11195-4",
+      "venue": "Probiotics and antimicrobial proteins",
+      "pmid": "42671526",
+      "id": "doi:10.1007/s12602-026-11195-4",
+      "tags": [],
+      "score": 7,
+      "pass": false,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2",
+        "P1"
+      ],
+      "reasons": {
+        "core": [
+          "de novo design"
+        ],
+        "method": [],
+        "context": [],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "Manganese@Gold cluster-coordinated covalent organic frameworks-based artificial metalloenzymes with cascade biocatalysis and amplified systemic stimulation to combat malignant tumor metastasis.",
+      "abstract": "Reactive oxygen species (ROS)-catalytic artificial enzymes have emerged as a promising way to combat malignant tumors, yet their efficacy remains constrained by tumor hypoxia, oxygen dependence, and robust antioxidant defenses. Herein, we report the de novo design of a bioinspired manganese@gold cluster-coordinated covalent organic frameworks-based artificial metalloenzymes (AuC@SCOF-Mn) with efficient cascade biocatalysis and amplified systemic stimulation to combat malignant tumor metastasis. Experimental and theoretical results demonstrate that the AuC@SCOF-Mn heterojunction architecture accelerates electron transfer and drives oxygen-independent type I photoreactions under low-dose light irradiation, which confer dual-enzyme-like activities to catalyze glucose-to-H 2 O 2 -to-ROS conversion and deplete intracellular glutathione. The multiple functionalities not only disrupt redox homeostasis to amplify ROS accumulation but also elicit potent tumoricidal effects through mitochondrial dysfunction and DNA damage. Beyond direct cytotoxicity, AuC-SCOF-Mn effectively reprograms the tumor microenvironment by enhancing cytokine-cytokine receptor interactions, thereby promoting dendritic cell antigen presentation, CD8 + T cell activation, and NK cell infiltration. Correspondingly, AuC@SCOF-Mn demonstrates potent tumor suppression and long-term inhibition of tumor recurrence in vivo. When combined with checkpoint therapy, it further amplifies systemic antitumor responses and inhibits malignant tumor lung metastasis. We believe the innovative design of ROS-catalytic, photo-activabl",
+      "authors": [
+        "Min Y",
+        "Li Q",
+        "Wen Q",
+        "Wei Z",
+        "Wang M",
+        "Xing Z"
+      ],
+      "date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42402240/",
+      "doi": "10.1016/j.biomaterials.2026.124417",
+      "venue": "Biomaterials",
+      "pmid": "42402240",
+      "id": "doi:10.1016/j.biomaterials.2026.124417",
+      "tags": [],
+      "score": 7,
+      "pass": false,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "de novo design"
+        ],
+        "method": [],
+        "context": [],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "Protein folding with prebiotic amino acids: How far can we go?",
+      "abstract": "The earliest proteins likely emerged from a restricted repertoire of amino acids, raising the question of how much structural diversity was accessible before the expansion to the modern 20-letter alphabet. In their study, Půbal et al. systematically explore more than a thousand reduced alphabets composed of prebiotic amino acids. Their computational results for 100 residues long-chains suggest that increasing alphabet size in the range 2-10 broadens the diversity of predicted protein folds, extending beyond predominantly helical structures to more complex architectures. The experimental characterization of a protein designed from an eight-letter alphabet demonstrates that thermal stability can be substantially enhanced through sequence optimization without introducing additional amino acids. Together, these findings open new avenues for investigating the folding capabilities of proteins built exclusively from prebiotic amino acids. In particular, extending this framework to longer sequences, potentially capable of encoding more complex folds (e.g., deeply knotted proteins), would provide a means to probe a broader range of structural complexity accessible to prebiotic amino acid alphabets and test the limits of sequence optimization within these restricted chemical repertoires.",
+      "authors": [
+        "Fa&#xed;sca PF"
+      ],
+      "date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109145/",
+      "doi": "10.1111/febs.70800",
+      "venue": "The FEBS journal",
+      "pmid": "43109145",
+      "id": "doi:10.1111/febs.70800",
+      "tags": [],
+      "score": 7,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "protein design"
+        ],
+        "method": [],
+        "context": [],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceLabel": "arXiv",
+      "type": "preprint",
+      "title": "PACK*: Probably Approximately Correct Partition Function Estimation for Ensemble-Based Protein Design",
+      "abstract": "Ensemble-based protein design algorithms rank sequences by binding scores computed from partition functions of the bound complex, receptor, and ligand. Each residue conformation (RC) specifies an amino acid type and bounds on its side-chain dihedral angles. The partition functions sum Boltzmann weights over an RC assignment space that grows exponentially with the number of flexible residue positions. Furthermore, evaluating each assignment's energy requires expensive constrained local minimization to model the continuous side-chain flexibility for quantitative accuracy. We introduce PACK*, a randomized algorithm that formulates partition function evaluation as a statistical estimation problem to drastically reduce the number of expensive local minimizations. To estimate partition functions via importance sampling, we construct a cheaper distribution called the L-distribution, over RC assignments. Dynamic programming on the branch decomposition exactly computes its normalization constant and enables independent sampling for importance reweighting. PACK* learns the L-distribution and yields finite-sample confidence intervals for the partition functions. The probability of reporting a confidence interval that meets the user-specified accuracy $\\varepsilon$ but fails to contain the true partition function is at most $δ$. We compared PACK* with MARK*, the previous state-of-the-art algorithm for provable partition function approximation in ensemble-based protein design. Across 873 sequence evaluations for 36 protein--ligand complexes, Spearman correlations between PACK* and MARK*",
+      "authors": [
+        "Liyang Zhu",
+        "Jonathan D. Jou",
+        "Allen C. McBride",
+        "Bruce R. Donald"
+      ],
+      "date": "2026-11-28",
+      "url": "https://arxiv.org/abs/2611.38486v1",
+      "venue": "arXiv",
+      "arxivId": "2611.38486v1",
+      "id": "url:https://arxiv.org/abs/2611.38486v1",
+      "tags": [],
+      "score": 7,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "protein design"
+        ],
+        "method": [],
+        "context": [],
+        "venue": "arxiv (+1)",
+        "source": "arxiv (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "Divergent precipitation micro-environments drive conformational reprogramming of Moringa oleifera seed proteins: From distinct assembly pathways to tailored functionalities.",
+      "abstract": "Current research on Moringa oleifera seed protein (MOSP) extraction overlooks how precipitation reprograms protein conformation and function. We applied conformational interventions - salting-out (MOSSP), acidic protonation (MOSAP), and alkaline deprotonation (MOSBP) - driving identical backbones into divergent assembly pathways. Unexpectedly, the solubility profile exhibits two pH-dependent minima, challenging the paradigm that protein precipitation occurs predominantly at the isoelectric point. MOSAP induced hydrophobic collapse into rigid aggregates with high thermal stability and exceptional emulsion stability, suitable for heat-resistant processing. MOSBP triggered unfolding and rearrangement, yielding aggregates with high α-helix content, low surface hydrophobicity, and improved water-holding capacity. Strikingly, MOSSP retains an arginine-rich network and net positive charge across pH 2-12, conferring pH-universal solubility (> 60%) and superior emulsifying and foaming properties, breaking the isoelectric insolubility barrier of plant proteins. This study elucidates conformational reprogramming and functional customization by divergent precipitation, offering a basis for directed MOSP extraction and tailored plant protein design.",
+      "authors": [
+        "Chen Z",
+        "Zhang L",
+        "Shu W",
+        "Zhang W",
+        "Zhang J",
+        "Zhao Q"
+      ],
+      "date": "2026-11-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43125824/",
+      "doi": "10.1016/j.foodchem.2026.152403",
+      "venue": "Food chemistry",
+      "pmid": "43125824",
+      "id": "doi:10.1016/j.foodchem.2026.152403",
+      "tags": [],
+      "score": 7,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "protein design"
+        ],
+        "method": [],
+        "context": [],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "A structure-selective endonuclease drives uniparental mitochondrial DNA inheritance",
+      "abstract": "Science, Volume 394, Issue 6828, Page 1140-1145, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aei0263?af=R",
+      "doi": "10.1126/science.aei0263?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aei0263?af=r",
+      "tags": [],
+      "score": 6,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Cells as single-molecule protein proximity networks",
+      "abstract": "",
+      "authors": [
+        "Filip Karlsson",
+        "Michele Simonetti",
+        "Christina Galonska",
+        "Max Karlsson",
+        "Hanna van Ooijen",
+        "Divya Thiagarajan"
+      ],
+      "date": "2026-12-01",
+      "url": "https://doi.org/10.1038/s41592-026-03318-0",
+      "doi": "10.1038/s41592-026-03318-0",
+      "venue": "Nature Methods",
+      "id": "doi:10.1038/s41592-026-03318-0",
+      "tags": [],
+      "score": 6,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature methods (+4)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Next-generation enzymes for genome engineering",
+      "abstract": "",
+      "authors": [
+        "Rosie Bunton-Stasyshyn"
+      ],
+      "date": "2026-12-01",
+      "url": "https://doi.org/10.1038/s41592-026-03397-z",
+      "doi": "10.1038/s41592-026-03397-z",
+      "venue": "Nature Methods",
+      "id": "doi:10.1038/s41592-026-03397-z",
+      "tags": [],
+      "score": 6,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature methods (+4)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Extracting biological structure and heterogeneity from the nano to the macro scale",
+      "abstract": "Abstract Fluorescence microscopy is an essential tool in biology. It has revealed great variability at multiple scales, in macromolecular complexes, cells and organisms. Understanding this variability will reveal the mechanisms by which genetically or biochemically identical systems adopt different biological states. Achieving this requires the ability to extract both the underlying biological structure and how it varies across the population. Currently, the field lacks general techniques to deal with arbitrary structures and different types of variability. Here we present SQUASSH, a convolutional neural network-based approach to freely fit structural models to fluorescence microscopy data that simultaneously quantifies variability to reveal correlations, dynamics and systematic distortions. SQUASSH is highly versatile: it accommodates diverse imaging modalities at length scales from nanometer to millimeter. This approach opens up applications such as revealing patterns in shape changes from the nano to the macro scale and characterizing systems biology of dynamical processes.",
+      "authors": [
+        "Edward Rosten",
+        "Daniel Stedman",
+        "Lee-Ya Chu",
+        "Kokila Wickramanayake",
+        "George Littlejohn",
+        "Katherine Baxter"
+      ],
+      "date": "2026-12-01",
+      "url": "https://doi.org/10.1038/s41592-026-03246-z",
+      "doi": "10.1038/s41592-026-03246-z",
+      "venue": "Nature Methods",
+      "id": "doi:10.1038/s41592-026-03246-z",
+      "tags": [],
+      "score": 6,
+      "pass": false,
+      "category": "tools",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature methods (+4)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "A heterotrimeric DEG/ENaC channel with a single peptide binding site gated by the endogenous wound signal Vulnusin",
+      "abstract": "",
+      "authors": [
+        "Peng Jin",
+        "Laura Koepping",
+        "Alexandra Houser",
+        "Yanmeng Guo",
+        "Feng Wang",
+        "Hao Wu"
+      ],
+      "date": "2026-12-04",
+      "url": "https://doi.org/10.1038/s41467-026-78780-7",
+      "doi": "10.1038/s41467-026-78780-7",
+      "venue": "Nature Communications",
+      "id": "doi:10.1038/s41467-026-78780-7",
+      "tags": [],
+      "score": 5,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature communications (+3)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "High-fidelity generalizable light-field reconstruction of biological dynamics with physics-informed meta neural representation",
+      "abstract": "Abstract Light-field microscopy (LFM) captures 3D biological dynamics from single 2D snapshots but suffers from limited resolution and fidelity during 2D-to-3D inversion due to the spatial-angular tradeoff. Here, we introduce light-field meta neural representation (LFMNR), a novel self-supervised paradigm that utilizes physics-informed light-field implicit neural representation (LFINR) and meta learning for high-quality 3D reconstruction in Fourier-LFM. By developing a physics-based hybrid-rendering model, LFINR achieves high-fidelity light-field reconstruction with enhanced spatial resolution ( > 1.4-fold improvement). Additionally, the integration of meta learning and progressive sampling strategies mitigates INR’s intrinsic limitation in low reconstruction speed caused by scene-specific optimization, enabling a ~ 100-fold acceleration in the representation of consecutive volumes and facilitating the visualization of sustained 3D dynamics. These advancements enable LFMNR to deliver superior imaging with high spatiotemporal resolution and low phototoxicity, as demonstrated by capturing instantaneous voltage signals in C. elegans at 100 volumes per second and recording 6000 time points of organelle dynamics over 25 h.",
+      "authors": [
+        "Chengqiang Yi",
+        "Jiahao Sun",
+        "Shiqi Mao",
+        "Minglu Sun",
+        "Yifan Ma",
+        "Sicen Wu"
+      ],
+      "date": "2026-12-04",
+      "url": "https://doi.org/10.1038/s41467-026-80228-x",
+      "doi": "10.1038/s41467-026-80228-x",
+      "venue": "Nature Communications",
+      "id": "doi:10.1038/s41467-026-80228-x",
+      "tags": [],
+      "score": 5,
+      "pass": false,
+      "category": "experiments",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature communications (+3)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Diel rhythms shape marine viral community structure and activity across the host domains of life",
+      "abstract": "",
+      "authors": [
+        "Muhammad Zain Ul Arifeen",
+        "Songze Chen",
+        "Xiaomeng Wang",
+        "Shuaishuai Xu",
+        "Jianchang Tao",
+        "Yanlin Zhao"
+      ],
+      "date": "2026-12-04",
+      "url": "https://doi.org/10.1038/s41467-026-79724-x",
+      "doi": "10.1038/s41467-026-79724-x",
+      "venue": "Nature Communications",
+      "id": "doi:10.1038/s41467-026-79724-x",
+      "tags": [],
+      "score": 5,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature communications (+3)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Ferroelectric interlayer excitons with spatially programmable dipoles in bilayer WSe2",
+      "abstract": "Abstract Interlayer excitons in van der Waals semiconductors are compelling platforms for many-body physics and optoelectronics, owing to their large binding energies and permanent dipole moments. Yet in conventional heterostructures, the dipole orientation is fixed by static band alignment, precluding active control. Here we demonstrate ferroelectric interlayer excitons in rhombohedral bilayer WSe 2 , whose permanent dipole moments are reversibly and nonvolatilely switched by sliding ferroelectricity. An applied electric field drives in-plane sliding, flipping the type-II band alignment and hence the interlayer exciton dipole. This switching is evidenced by hysteretic Stark shifts in both reflectance and luminescence and becomes particularly prominent in high-lying exciton emissions. The effect extends robustly to charged excitonic states under electrostatic doping. Spatial mapping of the interlayer excitonic dipole across independently gated regions reveals electrically programmable ferroelectric domains and demonstrates nonvolatile multi-bit excitonic memory within a single bilayer, establishing sliding ferroelectric semiconductors as a reconfigurable platform for excitonic circuits.",
+      "authors": [
+        "Yao Lu",
+        "Chao-Peng Shen",
+        "Fabian Buchner",
+        "Yu-Han Bao",
+        "Xinyue Zhang",
+        "Jueting Zheng"
+      ],
+      "date": "2026-12-04",
+      "url": "https://doi.org/10.1038/s41467-026-80147-x",
+      "doi": "10.1038/s41467-026-80147-x",
+      "venue": "Nature Communications",
+      "id": "doi:10.1038/s41467-026-80147-x",
+      "tags": [],
+      "score": 5,
+      "pass": false,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P1"
+      ],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature communications (+3)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Cryo-EM structure of α-synuclein fibrils harboring the dementia with lewy bodies-associated E83Q mutation",
+      "abstract": "",
+      "authors": [
+        "Notash Shafiei",
+        "Inayatullah Mohammed",
+        "Senthil T. Kumar",
+        "Kazadi Ekundayo",
+        "Ahmed Sadek",
+        "Anne-Laure Mahul-Mellier"
+      ],
+      "date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.str.2026.11.003",
+      "doi": "10.1016/j.str.2026.11.003",
+      "venue": "Structure",
+      "id": "doi:10.1016/j.str.2026.11.003",
+      "tags": [],
+      "score": 5,
+      "pass": false,
+      "category": "experiments",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [
+          "cryo-em"
+        ],
+        "venue": "structure (+2)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Cryo-EM structure of the Arabidopsis thaliana V-type ATPase",
+      "abstract": "",
+      "authors": [
+        "Mariia Khamina",
+        "Nadja Wunsch",
+        "Upendo Lupanga",
+        "Fabian Fink",
+        "Hanlin Wang",
+        "Piers A. Hemsley"
+      ],
+      "date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.str.2026.10.002",
+      "doi": "10.1016/j.str.2026.10.002",
+      "venue": "Structure",
+      "id": "doi:10.1016/j.str.2026.10.002",
+      "tags": [],
+      "score": 5,
+      "pass": false,
+      "category": "experiments",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [
+          "cryo-em"
+        ],
+        "venue": "structure (+2)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Dynamic ring rearrangements underlie transport by MCE proteins",
+      "abstract": "",
+      "authors": [
+        "Giedrė Ratkevičiūtė",
+        "Benjamin F. Cooper",
+        "Mikel Iceta-Tena",
+        "Marcos Gragera",
+        "Simon G. Caulton",
+        "Peter Wotherspoon"
+      ],
+      "date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.str.2026.10.005",
+      "doi": "10.1016/j.str.2026.10.005",
+      "venue": "Structure",
+      "id": "doi:10.1016/j.str.2026.10.005",
+      "tags": [],
+      "score": 4,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "structure (+2)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "High resolution structures of rat brain V-ATPase with concanamycin",
+      "abstract": "",
+      "authors": [
+        "Yui Nishida",
+        "Fuka Ueda",
+        "Shinsuke Akisada",
+        "Atsuko Nakanishi",
+        "Kyosuke Sugawara",
+        "Takumi Isamoto"
+      ],
+      "date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.str.2026.10.008",
+      "doi": "10.1016/j.str.2026.10.008",
+      "venue": "Structure",
+      "id": "doi:10.1016/j.str.2026.10.008",
+      "tags": [],
+      "score": 4,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "structure (+2)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Structures of the human endosomal Na+/H+ exchanger NHE6",
+      "abstract": "",
+      "authors": [
+        "Philip Schmiege",
+        "Harris Shaikh",
+        "Magalie Lambert",
+        "Zheng Xing",
+        "Joachim Herz",
+        "Xiaochun Li"
+      ],
+      "date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.str.2026.11.007",
+      "doi": "10.1016/j.str.2026.11.007",
+      "venue": "Structure",
+      "id": "doi:10.1016/j.str.2026.11.007",
+      "tags": [],
+      "score": 4,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "structure (+2)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "ERIS2: A deep-learning platform for predicting mutation-induced protein stability changes",
+      "abstract": "",
+      "authors": [
+        "Srinivasan Ekambaram",
+        "Debarshi Kundu",
+        "Swaroop Ghosh",
+        "Nikolay V. Dokholyan"
+      ],
+      "date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.str.2026.10.003",
+      "doi": "10.1016/j.str.2026.10.003",
+      "venue": "Structure",
+      "id": "doi:10.1016/j.str.2026.10.003",
+      "tags": [],
+      "score": 4,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "structure (+2)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "The protein tyrosine phosphatase interactome: beyond catalytic activity",
+      "abstract": "",
+      "authors": [
+        "Adina-Gabriela Vasilescu",
+        "Andrei-Mihai Vasilescu",
+        "Andra-Elena Coșoreanu-Șulea",
+        "Ștefan-Eugen Szedlacsek"
+      ],
+      "date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.tibs.2026.09.001",
+      "doi": "10.1016/j.tibs.2026.09.001",
+      "venue": "Trends in Biochemical Sciences",
+      "id": "doi:10.1016/j.tibs.2026.09.001",
+      "tags": [],
+      "score": 4,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "trends in biochemical sciences (+2)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Prion-like proteins as facilitators of molecular memory in plants",
+      "abstract": "",
+      "authors": [
+        "Jayde J. Johnson",
+        "Heather M. Meyer"
+      ],
+      "date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.tibs.2026.08.005",
+      "doi": "10.1016/j.tibs.2026.08.005",
+      "venue": "Trends in Biochemical Sciences",
+      "id": "doi:10.1016/j.tibs.2026.08.005",
+      "tags": [],
+      "score": 4,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "trends in biochemical sciences (+2)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Science must resist casting the public as passive",
+      "abstract": "Science, Volume 394, Issue 6828, Page 1067-1068, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aem2610?af=R",
+      "doi": "10.1126/science.aem2610?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aem2610?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "experiments",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "A trove of antiviral TRIM family E3 ligases in reptiles",
+      "abstract": "Science, Volume 394, Issue 6828, Page 1090-1095, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.adz8341?af=R",
+      "doi": "10.1126/science.adz8341?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.adz8341?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Genomic insights into population dynamics at the agropastoral crossroads of East Eurasia",
+      "abstract": "Science, Volume 394, Issue 6828, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aeb5120?af=R",
+      "doi": "10.1126/science.aeb5120?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aeb5120?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "A universal platform for semiconducting hydrogels and circuits",
+      "abstract": "Science, Volume 394, Issue 6828, Page 1134-1139, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aec6049?af=R",
+      "doi": "10.1126/science.aec6049?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aec6049?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Opposing regulation of emotional versus physical pain by oxytocin in the mouse insular cortex",
+      "abstract": "Science, Volume 394, Issue 6828, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aee5904?af=R",
+      "doi": "10.1126/science.aee5904?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aee5904?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Cephalopod brain expansion is driven by neurogenic organs outside the central nervous system",
+      "abstract": "Science, Volume 394, Issue 6828, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aee8374?af=R",
+      "doi": "10.1126/science.aee8374?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aee8374?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Electronic DNA functions in electrochemical transistors",
+      "abstract": "Science, Volume 394, Issue 6828, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aef6372?af=R",
+      "doi": "10.1126/science.aef6372?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aef6372?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Deliberate translocation of two wallaby species to Wallacea 42,000 years ago",
+      "abstract": "Science, Volume 394, Issue 6828, Page 1110-1114, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aeh5214?af=R",
+      "doi": "10.1126/science.aeh5214?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aeh5214?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Chiral tertiary alcohols and epoxides from asymmetric C–H activation of α-oxy amides",
+      "abstract": "Science, Volume 394, Issue 6828, Page 1126-1133, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aeh7574?af=R",
+      "doi": "10.1126/science.aeh7574?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aeh7574?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Practical synthesis of chetomin-type alkaloids",
+      "abstract": "Science, Volume 394, Issue 6828, Page 1121-1125, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aei2385?af=R",
+      "doi": "10.1126/science.aei2385?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aei2385?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Surface-code logical operations on a superconducting quantum processor",
+      "abstract": "Science, Volume 394, Issue 6828, Page 1115-1120, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aek2102?af=R",
+      "doi": "10.1126/science.aek2102?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aek2102?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "A layered crystalline lithium–organic-framework electrolyte for all-solid-state batteries",
+      "abstract": "Science, Volume 394, Issue 6828, Page 1146-1151, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aei8355?af=R",
+      "doi": "10.1126/science.aei8355?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aei8355?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Snowball refrigeration of Earth’s crust mimics glacial erosion",
+      "abstract": "Science, Volume 394, Issue 6828, Page 1096-1100, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aed3341?af=R",
+      "doi": "10.1126/science.aed3341?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aed3341?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Compute-in-physics with a memristor dynamic system for combinatorial optimization",
+      "abstract": "Science, Volume 394, Issue 6828, Page 1101-1109, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aec3435?af=R",
+      "doi": "10.1126/science.aec3435?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aec3435?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "A corticostriatal circuit updates subjective beliefs about latent task states",
+      "abstract": "Science, Volume 394, Issue 6828, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aeh1762?af=R",
+      "doi": "10.1126/science.aeh1762?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aeh1762?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Mars’ dynamic habitability, past and present",
+      "abstract": "Science, Volume 394, Issue 6828, Page 1072-1081, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.adp0865?af=R",
+      "doi": "10.1126/science.adp0865?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.adp0865?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    }
+  ]
+}
