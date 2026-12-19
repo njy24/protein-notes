@@ -1,0 +1,2496 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T00:01:32.702Z",
+  "threshold": 8,
+  "counts": {
+    "total": 148,
+    "passed": 14,
+    "byCategory": {
+      "experiments": 11,
+      "commentary": 1,
+      "design": 1,
+      "methods": 1
+    }
+  },
+  "ingest": {
+    "arxiv": 5,
+    "pubmed": 14,
+    "crossref": 96,
+    "rss:Nature": 2,
+    "rss:Nature Biotechnology": 0,
+    "rss:Nature Methods": 0,
+    "rss:Nature Communications": 1,
+    "rss:Science": 30,
+    "rss:bioRxiv · Biochemistry": 1,
+    "rss:bioRxiv · Bioinformatics": 0
+  },
+  "errors": [],
+  "items": [
+    {
+      "source": "arxiv",
+      "sourceLabel": "arXiv",
+      "type": "preprint",
+      "title": "Benchmarking large language models for antibody binding prediction with BaGround",
+      "abstract": "Antibody discovery outpaces lab testing, making computational screening essential. To test whether general-purpose large language models (LLMs) can predict antibody-antigen binding from sequence alone, BaGround benchmarks 12 frontier LLMs against protein folding models (PFMs) across 136 targets spanning patents, literature retests, and blinded screens. On patent tasks, 11 LLMs performed near chance or abstained, while Claude Fable 5.2 outperformed all six PFMs in binder-decoy pairs (91.9% versus 69.8% for IntelliFold v2) and 1-in-50 selection (42.1% versus 29.5% for Protenix-v2). Affinity ranking across 496 measured KD pairs was weak for both classes (top Spearman's rho = 0.078 for LLMs; 0.057 for PFMs). However, Fable 5.2 named all 45 antigens across prompts and still favored patent antibodies on wrong antigens; its epitope hit rate barely beat random (60.0% versus 54.8%), and masking predicted contacts retained 90.6% of its original-antigen advantage. Lab retests confirmed only 46 of 123 published single-domain designs: default-positive LLMs matched up to 86.2% of published claims but fell to 32.0% on retest, whereas conservative models scored higher mainly by rejecting nonbinders. In blinded screens of 221 IL-7Ralpha candidates (nine binders), every PFM outperformed all LLMs in precision-recall area under the curve, while the best LLM yielded at most 0.54 expected binders in ten picks; on 105 PD-L1 nonbinders, majority LLM voting called an average of 71.7 positive. Thus, recognizing familiar sequences did not translate into interface localization or prospective binder re",
+      "authors": [
+        "Yang Tan",
+        "Gangyu Sun",
+        "Fan Jiang",
+        "Dongxin Ye",
+        "Jiajun Yu",
+        "Jin Su"
+      ],
+      "date": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.21346v1",
+      "venue": "arXiv",
+      "arxivId": "2612.21346v1",
+      "id": "url:https://arxiv.org/abs/2612.21346v1",
+      "tags": [],
+      "score": 21,
+      "pass": true,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2",
+        "P1"
+      ],
+      "reasons": {
+        "core": [
+          "binder",
+          "binders",
+          "epitope"
+        ],
+        "method": [
+          "language model"
+        ],
+        "context": [
+          "benchmark"
+        ],
+        "venue": "arxiv (+1)",
+        "source": "arxiv (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "Computational design of a zero-radius proximity labelling enzyme.",
+      "abstract": "Accurate mapping of interactomes and organelle proteomes is foundational for achieving a molecular understanding of living cells 1 . Proximity labelling provides a powerful strategy, but existing enzymes 2-4 and photocatalysts 5,6 are limited by their spatial resolution, reliance on biotin and/or in vivo compatibility. Here we report FlexID, an engineered promiscuous ligase that catalyses the rapid attachment of diverse small-molecule probes to proximal endogenous proteins in living cells. Critically, FlexID operates through a zero-radius, direct-contact mechanism, offering superior spatial specificity compared with other proximity labelling methods. We engineered FlexID by combining sequence- and structure-trained computational models 7-9 to increase the promiscuous activity and structural stability of our starting template, lipoic acid ligase. FlexID was used for in vivo proximity labelling, organelle proteome mapping, molecular glue target identification, and a high-throughput, fluorescence-based screen for drug-modulated protein-protein interactions. Our study shows that computational protein design methods can be harnessed to create mechanistically distinct proximity labelling enzymes and establishes FlexID as a flexible, high-resolution tool for mapping protein interactions and organelle proteomes in living cells.",
+      "authors": [
+        "Dai SA",
+        "Cavanagh PE",
+        "Qiang A",
+        "Geng Q",
+        "Zhang Z",
+        "Dwyer BG"
+      ],
+      "date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199587/",
+      "doi": "10.1038/s41586-026-11398-3",
+      "venue": "Nature",
+      "pmid": "43199587",
+      "id": "doi:10.1038/s41586-026-11398-3",
+      "tags": [],
+      "score": 18,
+      "pass": true,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "protein design",
+          "protein-protein interaction"
+        ],
+        "method": [],
+        "context": [
+          "high-throughput"
+        ],
+        "venue": "nature (+5)",
+        "source": "pubmed (+2)",
+        "excluded": [
+          "small-molecule"
+        ]
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "Toxin-neutralizing therapeutics to treat C. difficile disease: A template for enteric antitoxins.",
+      "abstract": "Clostridioides difficile toxin B (TcdB) is a major driver of disease pathology and a validated therapeutic target in C. difficile infection. Recent advances have expanded toxin neutralization beyond conventional receptor-blocking antibodies to include engineered protein binders, conformationally active small molecules, host-directed inhibitors, and direct blockers of toxin processing and catalysis. These approaches reveal that nearly every obligate step in TcdB intoxication, from receptor engagement and endosomal translocation to autoprocessing and glucosyltransferase activity, can be pharmacologically intercepted. Here, we review these emerging strategies and examine the principles that determine whether potent inhibitors become effective enteric antitoxins, including target conservation, anatomical exposure, stability, and duration of target engagement. We further discuss how phenotypic screening, mechanistic characterization, structural biology, and generative design are shifting the field from empirical discovery toward programmable antitoxin development, with broader implications for therapeutic targeting of enteric bacterial toxins.",
+      "authors": [
+        "Liang H",
+        "Tam J",
+        "Melnyk RA"
+      ],
+      "date": "2026-12-31",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191125/",
+      "doi": "10.1080/19490976.2026.2778850",
+      "venue": "Gut microbes",
+      "pmid": "43191125",
+      "id": "doi:10.1080/19490976.2026.2778850",
+      "tags": [],
+      "score": 17,
+      "pass": true,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2",
+        "P1"
+      ],
+      "reasons": {
+        "core": [
+          "binder",
+          "binders",
+          "protein binder"
+        ],
+        "method": [],
+        "context": [],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": [
+          "small molecule"
+        ]
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "Protein solubility engineering for biocatalysis: molecular mechanisms, engineering strategies, and AI-driven design.",
+      "abstract": "Protein solubility is a key characteristic essential to recombinant protein production, structure elucidation, and therapeutic and industrial biotechnology applications. Solubility-related factors include protein sequence, folding energetics, conformational dynamics, aggregation mechanisms, and cellular environments. This primer focuses on the development of protein solubility engineering techniques, ranging from empirical optimization of expression and formulation conditions to rational redesign, directed evolution, computational prediction, protein engineering with the help of Artificial Intelligence (AI), and de novo protein design. The key strategies covered are solvent engineering, fusion-assisted expression, molecular chaperone systems, sequence optimization, structural modification, molecular dynamics simulations, machine learning prediction, and generative protein design. Environmental and formulation strategies enhance protein-solvent interactions and stability, while genetic and structural engineering enable permanent optimization of the protein sequence to achieve higher levels of protein folding and soluble expression. Combining protein design algorithms with synthetic biology, robotics, and an automated design-build-test-learn (DBTL) cycle is creating a new era of autonomous protein design. Synergistic integration of protein language models, molecular simulations, synthetic biology, and automation will be necessary to enable future protein design of highly soluble, stable, functional, manufacturable proteins beyond natural evolutionary capabilities.",
+      "authors": [
+        "Shad M",
+        "Din SU",
+        "Usman M"
+      ],
+      "date": "2026-12-15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192834/",
+      "doi": "10.1016/j.biochi.2026.12.011",
+      "venue": "Biochimie",
+      "pmid": "43192834",
+      "id": "doi:10.1016/j.biochi.2026.12.011",
+      "tags": [],
+      "score": 15,
+      "pass": true,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "protein design",
+          "de novo protein"
+        ],
+        "method": [
+          "language model"
+        ],
+        "context": [],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "Overcoming systematic data biases enables accurate prediction of enzyme k cat fold changes for computational protein design.",
+      "abstract": "Machine learning is increasingly used to guide protein engineering by predicting how mutations affect desired properties. Recent models for predicting enzyme turnover numbers ([Formula: see text]) report high accuracy, suggesting that mutation effects can be inferred directly from protein sequence. However, these approaches are typically evaluated on heterogeneous datasets of enzyme variants, where closely related sequences and systematic reporting patterns may confound model performance. A central challenge is therefore to determine whether current models truly capture mutation-specific effects or instead exploit statistical regularities in the data. Here we show that much of the reported accuracy in mutant [Formula: see text] prediction arises from two pervasive biases: variants of the same enzyme occupy a narrow activity range, and mutations within a group often share a common direction of change. Simple baselines that exploit these biases match or exceed the performance of existing models, indicating that high apparent accuracy does not imply mechanistic understanding. To address this limitation, we introduce a bias-aware framework that reformulates prediction as a pairwise fold-change task and evaluates performance on unseen mutant-mutant pairs, thereby isolating mutation-specific signal. A proof-of-principle implementation explains approximately one-third of the variance under these conditions and outperforms existing models on leakage-controlled benchmarks. More broadly, this work establishes a general strategy for evaluating and modeling mutation effects in biochemi",
+      "authors": [
+        "Rousset Y",
+        "Kroll A",
+        "Lercher MJ"
+      ],
+      "date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43203699/",
+      "doi": "10.1073/pnas.2625112123",
+      "venue": "Proceedings of the National Academy of Sciences of the United States of America",
+      "pmid": "43203699",
+      "id": "doi:10.1073/pnas.2625112123",
+      "tags": [],
+      "score": 14,
+      "pass": true,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2",
+        "P1"
+      ],
+      "reasons": {
+        "core": [
+          "protein design"
+        ],
+        "method": [],
+        "context": [
+          "benchmark",
+          "dataset"
+        ],
+        "venue": "science (+5)",
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "Chemical Biology in the Age of Artificial Intelligence: From Ligand Discovery to Virtual Cells.",
+      "abstract": "Artificial intelligence is rapidly changing how scientists, including chemical biologists, conduct research. This review is intended to serve as an introduction for chemical biologists to applications of artificial intelligence in chemical biology. We review how chemical and biological data are featurized, the types of models commonly used in chemical biology applications, challenges in assessing accuracy of artificial intelligence models, and recent developments in agentic artificial intelligence for autonomous research. The applications we will cover include protein structure prediction, ligand discovery, peptide and protein design, prediction of mutational effects, interactomics and gene regulation, and virtual cells.",
+      "authors": [
+        "Guo X",
+        "Ma Y",
+        "McDaniel JM",
+        "Vadlamudi S",
+        "Butt CM",
+        "Fieldhouse MR"
+      ],
+      "date": "2026-12-18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43036097/",
+      "doi": "10.1021/acschembio.6c00553",
+      "venue": "ACS chemical biology",
+      "pmid": "43036097",
+      "id": "doi:10.1021/acschembio.6c00553",
+      "tags": [],
+      "score": 13,
+      "pass": true,
+      "category": "commentary",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "protein design"
+        ],
+        "method": [
+          "structure prediction",
+          "agent"
+        ],
+        "context": [],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "Intra-Protein Interfaces Control Folding Dynamics and Mechanical Stability in a De Novo Designed Repeat Protein.",
+      "abstract": "Protein design has made it possible to generate stable structures with high accuracy, but the principles that determine how designed proteins fold and respond to force remain less understood. Repeat proteins provide a powerful test case because their stability is distributed across modular structural units and nearest-neighbor interfaces rather than concentrated in a single hydrophobic core. Here, we used single-molecule optical tweezers, intramolecular cross-linking, and molecular dynamics simulations to dissect the folding landscape of DHR14R, a de novo designed helical repeat protein with a deep-learning-redesigned sequence. By introducing site-specific intramolecular cross-links, we imposed defined boundary conditions on the repeat array and directly manipulated its mechanical folding pathway. DHR14R unfolds reversibly from its mechanically weakest boundary, the N-terminus, through a series of discrete intermediates. Refolding begins with the formation of a three-helix seed rather than a complete two-helix repeat, showing that the structural repeat is not the elementary cooperative folding unit. Preformed terminal interfaces accelerate folding, indicating that seed formation is rate-limiting. Stabilizing both termini eliminates the low-force terminal-fraying pathway and forces disruption of internal interfaces, increasing mechanical stability more than 2-fold. Together, these results show that mechanical stability in a modular repeat protein is pathway-limited rather than simply determined by local structure stability. Eliminating weak boundary pathways can reroute the",
+      "authors": [
+        "Wei&#xdf; M",
+        "Heit AL",
+        "Milles LF",
+        "Stigler J"
+      ],
+      "date": "2026-12-15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187596/",
+      "doi": "10.1021/acsnano.6c14783",
+      "venue": "ACS nano",
+      "pmid": "43187596",
+      "id": "doi:10.1021/acsnano.6c14783",
+      "tags": [],
+      "score": 12,
+      "pass": true,
+      "category": "design",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "protein design",
+          "de novo design"
+        ],
+        "method": [],
+        "context": [],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Massively parallel analysis of coding mutations with CodonPrime",
+      "abstract": "Abstract Most coding mutations are of unknown function, limiting their biological and therapeutic interpretation. While prime editing enables precise genomic alterations, mutations often reside in sequence contexts unfavorable to current prime-editing guide RNA (pegRNA) designs. Here we develop CodonPrime, a prime-editing framework that exploits codon degeneracy surrounding a mutation site to substantially expand its targeting set of pegRNAs. We use CodonPrime to screen ~2,500 amino acid mutations spanning 298 cancer-associated genes, increasing per-mutation editing efficiency 11.4-fold and expanding targetable substitutions by >50% over conventional pegRNA designs. Approximately 10% of these mutations enhance cell growth, validating oncogenic hotspots and uncovering 30 previously uncharacterized mutations with oncogenic potential (for example HNF1A R272C ). Our analysis uncovers dominant effects in paralogous genes (for example RHOBTB1/2 ) and organization of mutant phenotypes in functional pathways (for example PI3K–MTOR signaling). We present a transformer-based toolkit for design of codon-optimized pegRNAs, enabling scalable interrogation of human coding variants.",
+      "authors": [
+        "Xiaoyu Zhao",
+        "Isabella Panagiotou",
+        "Rachel Collier",
+        "Catalina Fogg",
+        "Katherine Licon",
+        "John J. Y. Lee"
+      ],
+      "date": "2026-12-14",
+      "url": "https://doi.org/10.1038/s41592-026-03364-8",
+      "doi": "10.1038/s41592-026-03364-8",
+      "venue": "Nature Methods",
+      "id": "doi:10.1038/s41592-026-03364-8",
+      "tags": [],
+      "score": 11,
+      "pass": true,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2",
+        "P1"
+      ],
+      "reasons": {
+        "core": [
+          "hotspot"
+        ],
+        "method": [],
+        "context": [],
+        "venue": "nature methods (+4)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Molecular basis for the role of Ripr in Plasmodium falciparum invasion of human erythrocytes",
+      "abstract": "Abstract Plasmodium falciparum causes the most severe malaria, and merozoite invasion of erythrocytes is a vulnerable, antibody‑accessible step of the blood‑stage cycle. PfRipr is an essential component of the PCRCR invasion complex, yet the structural basis for antibody‑mediated neutralisation remains unclear. Here, we map inhibitory and non‑inhibitory epitopes across PfRipr and show that all potent inhibitors localise to the tail region (EGF6-8) and one moderate inhibitor to the core domain. Crystal structures reveal that inhibitory antibodies restrict the flexibility surrounding EGF7. Indeed, EGF7 buried surface area correlates strongly with inhibitory potency, identifying this domain as the principal invasion inhibitory determinant. Pairwise antibody combinations revealed unexpected synergy, with non‑inhibitory mAbs potentiating anti‑Rh5 activity. Conditional deletion, sequence replacement or positional swapping of EGF6-8 abolished invasion, demonstrating that both sequence and spatial arrangement are indispensable. These data define EGF7 as a conserved, functionally essential vulnerability and provide a blueprint for rational EGF6-8 immunogen design capable of eliciting P. falciparum strain‑transcending protection against blood‑stage malaria.",
+      "authors": [
+        "Xiao Xiao",
+        "Qingmiao Zhou",
+        "Danushka S. Marapana",
+        "Thomas C. McLean",
+        "Rainbow W. B. Chan",
+        "Shabih Shakeel"
+      ],
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.1038/s41467-026-81223-y",
+      "doi": "10.1038/s41467-026-81223-y",
+      "venue": "Nature Communications",
+      "id": "doi:10.1038/s41467-026-81223-y",
+      "tags": [],
+      "score": 10,
+      "pass": true,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "epitope"
+        ],
+        "method": [],
+        "context": [],
+        "venue": "nature communications (+3)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "A context-aware single-cell proteomics analysis pipeline",
+      "abstract": "Abstract Single-cell proteomics by mass spectrometry can now quantify hundreds to thousands of proteins per cell, but the field lacks standardised analysis pipelines that accommodate the diversity of instruments, sample preparation workflows and biological contexts encountered in practice. Existing workflows, largely adapted from single-cell transcriptomics, do not account for the informative missingness, ambient protein contamination and limited feature numbers of proteomic data, and cell type annotation remains a manual bottleneck that is subjective and hard to reproduce. Here we present Context-Aware Single-Cell Proteomics Analysis (CASPA), an end-to-end pipeline that combines adaptive quality control, entropy-guided iterative batch correction, multi-modality marker discovery and context-aware annotation by large language models. Benchmarking on published datasets from developing human brain and glioblastoma-associated neutrophils revealed systematic annotation failures, which we mitigated with a three-round prompt architecture that derives dataset-specific constraints before marker evidence is presented. In held-out validation on a skin tumour dataset, annotations agreed with fluorescence-activated cell sorting labels for 226 of 249 cells, and in the caerulein-injured pancreas immunohistochemistry supported the annotated macrophage, stellate and immune populations. CASPA delivers annotations that are stratified by confidence, interpretable and fully auditable, supporting expert review rather than replacing it.",
+      "authors": [
+        "Carla Salomó Coll",
+        "Agata N. Makar",
+        "Alejandro J. Brenes",
+        "Joseph Inns",
+        "Matthias Trost",
+        "Neil Rajan"
+      ],
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.1038/s41467-026-81115-1",
+      "doi": "10.1038/s41467-026-81115-1",
+      "venue": "Nature Communications",
+      "id": "doi:10.1038/s41467-026-81115-1",
+      "tags": [],
+      "score": 10,
+      "pass": true,
+      "category": "experiments",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [
+          "language model"
+        ],
+        "context": [
+          "benchmark",
+          "dataset"
+        ],
+        "venue": "nature communications (+3)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "uSort-M: Scalable Isolation of User-Defined Sequences from Diverse Pooled Libraries.",
+      "abstract": "Advances in high-throughput sequencing and computational protein design are expanding the catalog of known protein sequences far more rapidly than they can be functionally characterized, which often requires isolating individual DNA variants prior to a downstream assay. While obtaining large, pooled libraries has become commonplace, \"parsing\" the genes within these pools to yield physically isolated, sequence-verified constructs has increasingly represented a bottleneck. Here we develop user-defined Sorted Mutants (uSort-M) for the rapid and scalable isolation of desired DNA variants from widely available pooled DNA libraries. To demonstrate the uSort-M pipeline, we first parsed a 328-member scanning mutagenesis library of a ∼100-residue enzyme. Direct comparison between short-read and long-read sequencing demonstrated that both methods resolve variants with high fidelity, enabling recovery of 96% of desired library members by sorting eight 384-well plates at fivefold lower cost than traditional synthesis. We then demonstrated uSort-M's generalizability to complex libraries by parsing a sequence- and length-diverse 500-member library, recovering 88% of variants from shallow oversampling (<4-fold). Simulating each step in the workflow reproduced the observed recovery from measured library and sorting parameters alone, allowing us to predict the sampling depth needed for libraries containing thousands of sequences. To facilitate adoption, we package these simulations alongside data analysis and workflow management tools in an open-source Python toolkit. uSort-M provides a cos",
+      "authors": [
+        "Olivas MB",
+        "Almhjell PJ",
+        "Brixi LK",
+        "Shanahan JD",
+        "Fordyce PM"
+      ],
+      "date": "2026-12-18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43122655/",
+      "doi": "10.1021/acssynbio.6c00404",
+      "venue": "ACS synthetic biology",
+      "pmid": "43122655",
+      "id": "doi:10.1021/acssynbio.6c00404",
+      "tags": [],
+      "score": 9,
+      "pass": true,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2",
+        "P1"
+      ],
+      "reasons": {
+        "core": [
+          "protein design"
+        ],
+        "method": [],
+        "context": [
+          "open-source",
+          "high-throughput"
+        ],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceLabel": "arXiv",
+      "type": "preprint",
+      "title": "Scalable and universal biomolecular inverse folding with ComplexMPNN",
+      "abstract": "Inverse folding uses a target biomolecular structure to design sequences that can fold into it. In complexes, sequence design also needs to account for interactions between components. Here we present ComplexMPNN, a unified model for protein, RNA and DNA inverse folding. Its hierarchical encoder integrates structural and chemical information across the complex, and its coupled flow decoder refines sequences at selected positions. It can design individual chains or multiple components together and complete partially specified sequences. Across monomer and complex benchmarks, ComplexMPNN improves sequence recovery and refolding performance. Context analyses show that its predictions respond to partner sequences and local chemistry. Experimental tests identified rhodopsin designs with pigmentation indicating successful expression and zinc-finger designs with DNA-binding activity. By allowing interacting proteins and nucleic acids to be designed together, ComplexMPNN provides a basis for developing new protein-RNA and protein-DNA recognition pairs. Such pairs could support synthetic gene circuits in which individual regulators recognize distinct target sequences, allowing different genes to be controlled separately.",
+      "authors": [
+        "Yijie Zhang",
+        "Pengcheng Li",
+        "Yanyi Wang",
+        "Lingdong Shen",
+        "Tongyue Xu",
+        "Wenjie Yan"
+      ],
+      "date": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.27676v1",
+      "venue": "arXiv",
+      "arxivId": "2612.27676v1",
+      "id": "url:https://arxiv.org/abs/2612.27676v1",
+      "tags": [],
+      "score": 9,
+      "pass": true,
+      "category": "experiments",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [
+          "inverse folding",
+          "sequence design"
+        ],
+        "context": [
+          "benchmark"
+        ],
+        "venue": "arxiv (+1)",
+        "source": "arxiv (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "An efficient, effective and interpretable protein language model using sparse experts",
+      "abstract": "",
+      "authors": [],
+      "date": "2026-12-17",
+      "url": "https://doi.org/10.1038/s41592-026-03411-4",
+      "doi": "10.1038/s41592-026-03411-4",
+      "venue": "Nature Methods",
+      "id": "doi:10.1038/s41592-026-03411-4",
+      "tags": [],
+      "score": 9,
+      "pass": true,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [
+          "language model"
+        ],
+        "context": [],
+        "venue": "nature methods (+4)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceLabel": "arXiv",
+      "type": "preprint",
+      "title": "Latent-X3: Antibody Design for Frontier Therapeutic Challenges",
+      "abstract": "Therapeutic antibody programmes increasingly demand more than high-affinity binding: antibodies that modulate difficult targets, distinguish closely related ones, and retain function in advanced formats such as bispecifics. Designing such antibodies computationally, from sequence alone, is a long-standing goal. With Latent-X3, we present a frontier AI model that represents a significant step towards the zero-shot design of therapeutic starting points. Antibodies designed by Latent-X3 act as GPCR agonists and antagonists and as ion-channel inhibitors. Designed antibodies to a KRAS G12V peptide-MHC complex enable T-cell-mediated killing of cells displaying the cancer-associated peptide at picomolar concentrations while sparing those displaying the wild-type peptide, which differs by only a single amino acid. Forty bispecific constructs assembled from independently designed binding regions engage both targets simultaneously across three bispecific architectures and without further optimization. These advances reflect Latent-X3's design precision and reliability, demonstrated further by selective binding across seven targets, three experimental structures matching the designed antibody complexes to atomic accuracy and a 100% target-level hit rate on 24 benchmark antigens. By advancing on frontier therapeutic challenges in one model, Latent-X3 constitutes the next step towards the computational design of human-ready molecules. The model is available at https://platform.latentlabs.com.",
+      "authors": [
+        " Latent Labs Team",
+        "Daniella Pretorius",
+        "Simon Mathis",
+        "Rebecca Bartke-Croughan",
+        "Amir Motmaen",
+        "Bridget Li"
+      ],
+      "date": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28900v1",
+      "venue": "arXiv",
+      "arxivId": "2612.28900v1",
+      "id": "url:https://arxiv.org/abs/2612.28900v1",
+      "tags": [],
+      "score": 8,
+      "pass": true,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "antibody design"
+        ],
+        "method": [],
+        "context": [
+          "benchmark"
+        ],
+        "venue": "arxiv (+1)",
+        "source": "arxiv (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "Rapid-curing elastomeric adhesive protein hydrogel for mechanically recoverable wet tissue adhesion.",
+      "abstract": "Bioadhesives for interfaces with substantial modulus mismatches, such as tendon-to-bone insertions, require both robust wet adhesion and recovery from repeated deformation. To meet these requirements, a hybrid elastomeric adhesive protein (Res-MAP) was engineered by genetically fusing the minimal elastomeric consensus repeat motif of insect resilin with a mussel adhesive protein (MAP)-derived repeat block. A non-chromatographic, heat-assisted salting-out purification strategy that exploits the innate heat tolerance of resilin enabled efficient recovery of soluble Res-MAP. Under ruthenium/persulfate-mediated visible light irradiation, Res-MAP rapidly formed a dityrosine-crosslinked elastic hydrogel. Compared with the established MAP hydrogel, the Res-MAP hydrogel retained measurable wet tissue adhesion while exhibiting high energy recovery over 10 repeated compression cycles. These findings support an elastomeric adhesive protein design that combines rapid photocuring, wet tissue adhesion, and cyclic recoverability.",
+      "authors": [
+        "Hahm J",
+        "Cho SK",
+        "Lee S",
+        "Jeon EY",
+        "Cha HJ"
+      ],
+      "date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205678/",
+      "doi": "10.1016/j.ijbiomac.2026.155681",
+      "venue": "International journal of biological macromolecules",
+      "pmid": "43205678",
+      "id": "doi:10.1016/j.ijbiomac.2026.155681",
+      "tags": [],
+      "score": 7,
+      "pass": false,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "protein design"
+        ],
+        "method": [],
+        "context": [],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
+      "abstract": "",
+      "authors": [],
+      "date": "2026-12-17",
+      "url": "https://doi.org/10.1038/d41586-026-04072-1",
+      "doi": "10.1038/d41586-026-04072-1",
+      "venue": "Nature",
+      "id": "doi:10.1038/d41586-026-04072-1",
+      "tags": [],
+      "score": 7,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature (+5)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "No oxygen? No problem! Simplifying the synthesis of anaerobic proteins",
+      "abstract": "",
+      "authors": [
+        "Amber Dance"
+      ],
+      "date": "2026-12-17",
+      "url": "https://doi.org/10.1038/d41586-026-04022-x",
+      "doi": "10.1038/d41586-026-04022-x",
+      "venue": "Nature",
+      "id": "doi:10.1038/d41586-026-04022-x",
+      "tags": [],
+      "score": 7,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature (+5)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Tyrosine halogenation converts α-defensins into potent immunomodulators",
+      "abstract": "Neutrophils are immune cells that eliminate microbes using a powerful arsenal of reactive oxygen species, hypohalous acids, proteases, and antimicrobial peptides, yet how these cytotoxic effectors act in concert remains poorly understood. Here, we identify an unrecognized synergy between oxidative and nonoxidative neutrophil defenses. Myeloperoxidase-derived hypohalous acids selectively halogenate α-defensins [human neutrophil peptides 1 to 3 (HNP1–3)] at tyrosine residues. This posttranslational modification occurs in both human and rat neutrophils and is prominent in diseases marked by neutrophil-rich inflammation. Halogenation increased HNP1 hydrophobicity without altering its structure, reprogramming these peptides into potent immunomodulatory mediators. Our analysis of the human haloproteome revealed an oxidative mechanism by which hypohalous acids rewire immune protein functions, uncovering an unexpected layer of cooperation between neutrophil effector systems.",
+      "authors": [
+        "Alessandro Foti",
+        "Robert Hurwitz",
+        "Kathrin Textoris-Taube",
+        "Miha Milek",
+        "Adam Pickrum",
+        "Ashley Castellaw"
+      ],
+      "date": "2026-12-17",
+      "url": "https://doi.org/10.1126/science.aee6948",
+      "doi": "10.1126/science.aee6948",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aee6948",
+      "tags": [],
+      "score": 7,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Strongly coupled ultracompressed self-cavity plasmon polaritons at millikelvin temperatures",
+      "abstract": "van der Waals heterostructures exhibit self-cavity resonances from subterahertz to terahertz frequencies and thus offer an attractive route toward cavity-modified phases of matter. Spectroscopy of such systems requires high frequency resolution at millikelvin temperatures, which is extremely challenging with existing methods. In this work, we demonstrate a platform for realizing and probing such systems. Superconducting layers define self-cavity structures with electromagnetic volume compression ranging from 10 7 to 10 10 . With an integrated graphene layer, we observe underdamped cavity plasmon polaritons at frequencies down to 0.04 terahertz that exhibit avoided crossings with cavity modes. To measure such spectra, we deploy a millikelvin-compatible subterahertz spectrometer based on a superconducting circuit. This work paves the way for simultaneous spectroscopy and transport measurements of cavity-matter hybrid systems at millikelvin temperatures.",
+      "authors": [
+        "Luojia Zhang",
+        "Andrew T. Pierce",
+        "Xuepeng Wang",
+        "Simon Reinhardt",
+        "Kenji Watanabe",
+        "Takashi Taniguchi"
+      ],
+      "date": "2026-12-17",
+      "url": "https://doi.org/10.1126/science.aej8867",
+      "doi": "10.1126/science.aej8867",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aej8867",
+      "tags": [],
+      "score": 7,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "Enzymatic detoxification mechanisms of histamine in fish and fermented aquatic products: research progress and future development strategies.",
+      "abstract": "Histamine is a biogenic amine and a chemical food safety hazard in fish and fermented aquatic products. Prevention and enzymatic degradation are complementary strategies. This review compares the catalytic mechanisms of diamine oxidase, histamine dehydrogenase, multicopper oxidase and glyceraldehyde-3-phosphate dehydrogenase, the latter as a moonlighting enzyme with limited histamine-degrading activity. Building on these mechanisms, we evaluate kinetic limitations from high salinity, low pH, and competing amines in fish and fermented aquatic products, including fish sauce and canned tuna homogenates, although final-product validation remains lacking. Food-grade immobilization and whole-cell biocatalysis are discussed as current or applied approaches, while AI-guided protein design and micro-/nanomotor systems remain at proof-of-concept or early-development stages. Despite progress in understanding histamine-degrading enzymes, application remains hindered by short enzymatic half-lives, process incompatibility, and inhibitor vulnerability. We propose a conceptual multi-hurdle framework centered on enzymatic degradation and complementary supply-chain measures, shifting seafood safety from reactive monitoring toward proactive control.",
+      "authors": [
+        "Zhao X",
+        "Gu Q",
+        "Liu S",
+        "Wang Z",
+        "Teng B",
+        "Gao S"
+      ],
+      "date": "2026-12-15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42913210/",
+      "doi": "10.1016/j.foodchem.2026.151609",
+      "venue": "Food chemistry",
+      "pmid": "42913210",
+      "id": "doi:10.1016/j.foodchem.2026.151609",
+      "tags": [],
+      "score": 7,
+      "pass": false,
+      "category": "commentary",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [
+          "protein design"
+        ],
+        "method": [],
+        "context": [],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Generative semantic multiplexing (SemaPlex) for accessible and scalable multiplexed fluorescence imaging",
+      "abstract": "Abstract Multiplexed fluorescence imaging enhances spatially resolved interrogation of complex, multimolecular cell processes that are insufficiently sampled using standard four- to five-plex imaging. Here we demonstrate generative ‘semantic multiplexing’ (SemaPlex), which is a simple experimental and deep learning strategy for amplifying marker plexity severalfold by semantically unmixing multiple markers combined per imaging channel, to improve accessibility and scalability for multiplexed imaging. We first characterize key determinants of SemaPlex performance, achieving precise computational multiplexing of two to eight markers synthetically mixed in one channel, facilitating enhanced cell phenotype classification. We then demonstrate practical SemaPlex application, acquiring ten markers over four channels (3 × 3-plex + 1) to efficiently emulate real multiplexed labeling. This permitted accurate reconstruction of quantitative single-cell phenotypic manifolds delineating cell cycle and mitotic dynamics, with internally validated error detection. Finally, we exemplify use of ‘semantic guides’—additional input channels that substantially enhance multiplexing fidelity. SemaPlex makes multiple-fold increases in fluorescence imaging plexity accessible, scalable and customizable, facilitating multiplexed imaging-based interrogation of complex cell biology.",
+      "authors": [
+        "Ihuan Gunawan",
+        "Moumitha Dey",
+        "Daniel P. Neumann",
+        "Felix V. Kohane",
+        "Yaqing He",
+        "Erik Meijering"
+      ],
+      "date": "2026-12-15",
+      "url": "https://doi.org/10.1038/s41592-026-03343-z",
+      "doi": "10.1038/s41592-026-03343-z",
+      "venue": "Nature Methods",
+      "id": "doi:10.1038/s41592-026-03343-z",
+      "tags": [],
+      "score": 7,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [
+          "deep learning"
+        ],
+        "venue": "nature methods (+4)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "ProSpect-Stab: Task-Specific Modeling of OGT-Associated Thermal Adaptation and Mutation-Level ΔΔG Effects.",
+      "abstract": "Accurately predicting protein thermostability and identifying mutations with favorable stability effects remain major challenges in protein engineering. Existing approaches often treat stability-related prediction as a single learning problem, despite the distinct biological scales underlying optimal growth temperature (OGT)-associated thermal adaptation and mutation-induced changes in unfolding free energy (ΔΔG). Although protein language models (PLMs) have substantially improved sequence-based prediction, downstream representations derived from globally pooled PLM embeddings may obscure localized mutation-associated signals and dilute residue-interaction patterns. Here, we present ProSpect-Stab, an interaction-aware deep learning framework that extracts implicit residue dependency signals directly from transformer attention maps without requiring experimental three-dimensional structures. ProSpect-Stab integrates a dual-branch OGT-associated temperature-threshold classifier with a difference-aware Siamese regressor for mutation-level ΔΔG prediction. On the >60 °C OGT-associated classification task, the full dual-branch classifier achieved an average precision (AP) of 0.7909 under the controlled frozen-backbone evaluation; however, sequence-only and capacity-matched sequence-only controls achieved comparable AP values of 0.7909 and 0.7924, respectively. For the primary mutation-level ΔΔG evaluation, the microscopic rational design module achieved a root mean squared error (RMSE) of 1.553, a Pearson correlation of 0.358, and a Spearman correlation of 0.380 under protein-gro",
+      "authors": [
+        "Deng Q",
+        "Wang H",
+        "Wu X",
+        "Lu F",
+        "Liu F"
+      ],
+      "date": "2026-12-18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43125000/",
+      "doi": "10.1021/acssynbio.6c00500",
+      "venue": "ACS synthetic biology",
+      "pmid": "43125000",
+      "id": "doi:10.1021/acssynbio.6c00500",
+      "tags": [],
+      "score": 6,
+      "pass": false,
+      "category": "tools",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [
+          "language model"
+        ],
+        "context": [
+          "deep learning"
+        ],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "arxiv",
+      "sourceLabel": "arXiv",
+      "type": "preprint",
+      "title": "Free-Energy-Inspired Tokenization of Antibody-Antigen Complexes",
+      "abstract": "Discrete structural representations provide a crucial foundation for applying modern machine learning frameworks, including language modeling and large multimodal models to protein structures and their integration with sequences and functional annotations. Despite the central role of antibodies in therapeutic development, effective tokenization of antibody-antigen complex structures remains a challenging problem. In particular, accurately capturing binding sites is difficult due to their high sensitivity to local geometric and energetic perturbations. To address this challenge, we propose a structure tokenization method that preserves binding-relevant compatibility signals during token-based reconstruction. Motivated by a free-energy decomposition of the antibody-antigen complex, we introduce two complementary consistency objectives: a sequence-compatibility term based on inverse-folding distributions and a structural-compatibility term based on distogram distributions. Both are obtained from decoder heads already present in the tokenizer, requiring no additional pretrained scoring model or architectural modification. We evaluate the proposed method on the Rosetta AntibodyDesign (RAbD) benchmark, demonstrating substantial improvements in Binding-lDDT and DockQ, reductions in I-RMSD, and transfer of the resulting tokens to downstream antibody modeling.",
+      "authors": [
+        "Junseok Lee",
+        "Yunhak Oh",
+        "Namkyeong Lee",
+        "Hyunchul Kim",
+        "Chanyoung Park"
+      ],
+      "date": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.23719v1",
+      "venue": "arXiv",
+      "arxivId": "2612.23719v1",
+      "id": "url:https://arxiv.org/abs/2612.23719v1",
+      "tags": [],
+      "score": 6,
+      "pass": false,
+      "category": "design",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [],
+        "method": [
+          "language model"
+        ],
+        "context": [
+          "benchmark"
+        ],
+        "venue": "arxiv (+1)",
+        "source": "arxiv (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "High-contrast photo-crosslinking MS of dynamic protein complexes",
+      "abstract": "Abstract Protein dynamics are essential for biological function but are challenging to study using structural biology methods, including crosslinking mass spectrometry. Here we show that photo-crosslinkers address this limitation; through their short reactive lifetimes, they reveal predominant topologies and conformations of proteins. Thus, photo-crosslinking mass spectrometry provides insights into dynamic protein structures, including the mapping of conformational ensembles and interactions with unstructured regions.",
+      "authors": [
+        "Zhuo Angel Chen",
+        "Eva Absmeier",
+        "James Stowell",
+        "Ludwig Roman Sinn",
+        "Shabih Shakeel",
+        "Tamara Sijacki"
+      ],
+      "date": "2026-12-15",
+      "url": "https://doi.org/10.1038/s41592-026-03393-3",
+      "doi": "10.1038/s41592-026-03393-3",
+      "venue": "Nature Methods",
+      "id": "doi:10.1038/s41592-026-03393-3",
+      "tags": [],
+      "score": 6,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature methods (+4)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Mixture of experts enables efficient, effective and interpretable protein representation",
+      "abstract": "",
+      "authors": [
+        "Ning Sun",
+        "Shuxian Zou",
+        "Tianhua Tao",
+        "Sazan Mahbub",
+        "Pan Li",
+        "Dian Li"
+      ],
+      "date": "2026-12-15",
+      "url": "https://doi.org/10.1038/s41592-026-03410-5",
+      "doi": "10.1038/s41592-026-03410-5",
+      "venue": "Nature Methods",
+      "id": "doi:10.1038/s41592-026-03410-5",
+      "tags": [],
+      "score": 6,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature methods (+4)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Trade-off between anaerobic methane oxidation and nitrogen removal in terrestrial and coastal soils and sediments",
+      "abstract": "Abstract Denitrification, anaerobic ammonium oxidation (ANA), and nitrite-dependent anaerobic methane oxidation (N-DAMO) all reduce nitrite to dinitrogen using different electron donors, but their contributions to global nitrogen removal in soils and sediments remain largely unknown. Here, we produce global maps of these three processes by compiling 3,936 observations from 174 studies. We show that N-DAMO contributes to summed nitrogen removal potential (NRP) in soils and sediments at five-fold the rate of ANA, next only to denitrification. N-DAMO exhibits a spatial pattern distinct from denitrification and ANA, and favors low-nitrogen environments, consistent with its low substrate half-saturation constants. This suggests a trade-off between methane mitigation and summed NRPs with increasing N availability. Under the lowest nitrogen intervention intensity, we predict that the summed NRPs approach their capacity while the contribution of N-DAMO declines. Our findings emphasize the significance of enhanced nitrogen management to achieve a win-win for methane mitigation and N removal.",
+      "authors": [
+        "Zetao Dai",
+        "Feiyang Huang",
+        "Feifei Wang",
+        "Yifei Fan",
+        "Qiqi Wei",
+        "Shengchang Yang"
+      ],
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.1038/s41467-026-81275-0",
+      "doi": "10.1038/s41467-026-81275-0",
+      "venue": "Nature Communications",
+      "id": "doi:10.1038/s41467-026-81275-0",
+      "tags": [],
+      "score": 5,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature communications (+3)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Mitochondrial protein synthesis aberrations drive metabolic rewiring and stress signalling in ageing and disease",
+      "abstract": "",
+      "authors": [
+        "Güleycan Lutfullahoglu",
+        "Kah Ying Ng",
+        "Seyedehshima Naddafi",
+        "Eli Berzell",
+        "Ani Akpinar",
+        "Alex E. Ekvik"
+      ],
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.1038/s41467-026-81304-y",
+      "doi": "10.1038/s41467-026-81304-y",
+      "venue": "Nature Communications",
+      "id": "doi:10.1038/s41467-026-81304-y",
+      "tags": [],
+      "score": 5,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature communications (+3)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Structure of the human KEOPS/tRNA complex and characterization of pathogenic variants causing Galloway Mowat syndrome",
+      "abstract": "",
+      "authors": [
+        "Charles Cirio",
+        "Sylvie Auxilien",
+        "Dominique Liger",
+        "Carlos A. H. Fernandes",
+        "Raoudha Dammak",
+        "Sophia Missoury"
+      ],
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.1038/s41467-026-81190-4",
+      "doi": "10.1038/s41467-026-81190-4",
+      "venue": "Nature Communications",
+      "id": "doi:10.1038/s41467-026-81190-4",
+      "tags": [],
+      "score": 5,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [
+        "P1"
+      ],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature communications (+3)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "An Adaptable Phase-Separating Protein Platform for Selective Pathogen Control.",
+      "abstract": "Aquaculture faces major disease outbreak challenges due to high stocking densities, while traditional treatments like antibiotics and vaccines remain costly, ineffective, or environmentally harmful. To address this, we engineered protein-based biocondensates functioning as adaptable \"liquid flocculants\" for the selective sequestration of aquatic pathogens. Our modular platform utilizes chimeric proteins combining a low-complexity region (LCR) that drives liquid-liquid phase separation (LLPS) with a target-specific rcSso7d mini-protein scaffold. Through extensive LCR screening and high-throughput yeast-display library selection, we developed chimeras exhibiting nanomolar affinities against Betanodavirus and Yersinia ruckeri, capable of undergoing LLPS at low concentrations in both marine and freshwater environments. In application assays, the marine chimera DBP1-P7.C3 achieved a 3-log reduction in Betanodavirus viral load and halted replication. Concurrently, the freshwater variant mHP1α-R2 suppressed Y. ruckeri proliferation for over 72 h. Furthermore, these chimeras displayed reversible binding, functional reusability, and minimal cytotoxicity across fish and human cell lines. By combining environmental responsiveness, low toxicity, and a highly customizable architecture that can be rapidly re-engineered against diverse targets including emerging pathogens, this biocondensate platform offers a versatile, sustainable, and eco-friendly biotechnological solution for disease management in aquaculture.",
+      "authors": [
+        "Vaquero ME",
+        "Vives AB",
+        "Berto P",
+        "Pascoli F",
+        "Romanyuk Z",
+        "Biasini L"
+      ],
+      "date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207411/",
+      "doi": "10.1002/smll.77131",
+      "venue": "Small (Weinheim an der Bergstrasse, Germany)",
+      "pmid": "43207411",
+      "id": "doi:10.1002/smll.77131",
+      "tags": [],
+      "score": 3,
+      "pass": false,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P1"
+      ],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [
+          "high-throughput"
+        ],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "Distal dynamic conformational remodeling of enzyme for enhanced taxadiene biosynthesis.",
+      "abstract": "Enzyme engineering of plant-derived biocatalysts is often hindered by low mutational tolerance at active sites and poor signal-to-noise ratio in distal regions, where beneficial mutations are obscured by neutral or deleterious variants. To address this distal bottleneck, we here propose a distal dynamic conformational remodeling (DDCR) strategy, a computation-driven pipeline integrating conservation analysis, co-evolutionary mapping, and surface-entropy reduction. This multitier filtering enables high-throughput enrichment of functional distal mutations from vast sequence space. We validated DDCR on taxadiene synthase (TS) and geranylgeranyl pyrophosphate synthase (BTS1), two key enzymes in taxol precursor biosynthesis. The optimal TS mutant (N263Y/N785T) increased taxadiene titer by 1.02-fold relative to wild type via π-π stacking and loop rigidification, while the best BTS1 variant (D145E/Q276E) further enhanced production by 1.36-fold than that of BTS1 wild type. Notably, distal remodeling (Q276E) establishes a superior structural framework that allows the active-site mutation D145E to reach full catalytic potential. Combined with pathway metabolic engineering, this strategy ultimately yielded a taxadiene titer increased by 50.23-fold over initial strain. Our findings offer a powerful and efficient approach for tailoring plant-derived enzymes to advance microbial natural product synthesis.",
+      "authors": [
+        "Zhang X",
+        "Wang Y",
+        "Zhang X",
+        "Cui Y",
+        "Yao Y",
+        "Shang Y"
+      ],
+      "date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192737/",
+      "doi": "10.1016/j.biortech.2026.136497",
+      "venue": "Bioresource technology",
+      "pmid": "43192737",
+      "id": "doi:10.1016/j.biortech.2026.136497",
+      "tags": [],
+      "score": 3,
+      "pass": false,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P1"
+      ],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [
+          "high-throughput"
+        ],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "pubmed",
+      "sourceLabel": "PubMed",
+      "type": "paper",
+      "title": "CROWN: Curated Repository of Well-Resolved Noncovalent Interactions.",
+      "abstract": "The usefulness of structural data sets for machine-learning models of protein-ligand recognition depends not only on their size, but also on how structural imperfections are handled. Existing resources typically trade structural rigor for scale. Recent data sets such as SPINDR improve large-scale structural data through systematic preprocessing, but restrictive inclusion criteria still discard much of the chemical and biological complexity represented in the Protein Data Bank (PDB). Here, we present Curated Repository Of Well-resolved Noncovalent interactions (CROWN), a machine-learning-ready data set built around a repair-first curation philosophy: structural inconsistencies are corrected whenever this can be done without compromising experimental evidence at the binding interface, while filtering is reserved for cases that cannot be repaired conservatively. Starting directly from deposited PDB structures, CROWN resolves alternate conformers and connectivity errors, reconstructs complete interaction environments, repairs missing or nonstandard regions outside the binding pocket, assigns protonation states at physiological pH and applies constrained energy minimization using flat-bottomed restraints to relieve local strain while preserving experimentally supported geometry. This strategy yields 193,374 protein-ligand complexes spanning 81,606 PDB entries and 18,516 UniProt accessions, representing more than a 5-fold increase in both complex count and protein diversity relative to SPINDR while retaining a uniform structural representation. Rather than organizing the data set",
+      "authors": [
+        "Poelmans R",
+        "Van Eynde W",
+        "Bruncsics B",
+        "Bruncsics B",
+        "Arany A",
+        "Moreau Y"
+      ],
+      "date": "2026-12-14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43124519/",
+      "doi": "10.1021/acs.jcim.6c03343",
+      "venue": "Journal of chemical information and modeling",
+      "pmid": "43124519",
+      "id": "doi:10.1021/acs.jcim.6c03343",
+      "tags": [],
+      "score": 2,
+      "pass": false,
+      "category": "tools",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": null,
+        "source": "pubmed (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Nature",
+      "type": "paper",
+      "title": "2 in Earth’s atmosphere]]>",
+      "abstract": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04094-9 Hot and dry conditions are weakening ecosystems’ ability to take up the greenhouse gas — a pattern that could worsen as temperatures rise.]]>",
+      "authors": [],
+      "date": null,
+      "url": "https://www.nature.com/articles/d41586-026-04094-9",
+      "doi": "10.1038/d41586-026-04094-9",
+      "venue": "Nature",
+      "id": "doi:10.1038/d41586-026-04094-9",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "experiments",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Nature",
+      "type": "paper",
+      "title": "3 ]]>",
+      "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11526-z Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl 3 ]]>",
+      "authors": [],
+      "date": null,
+      "url": "https://www.nature.com/articles/s41586-026-11526-z",
+      "doi": "10.1038/s41586-026-11526-z",
+      "venue": "Nature",
+      "id": "doi:10.1038/s41586-026-11526-z",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "experiments",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Rise of the AI zombies",
+      "abstract": "Science, Volume 394, Issue 6830, Page 1311-1312, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aem6133?af=R",
+      "doi": "10.1126/science.aem6133?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aem6133?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Non-Landau quasiparticles in strain-tuned Sr2RuO4",
+      "abstract": "Science, Volume 394, Issue 6830, Page 1337-1341, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.adx4103?af=R",
+      "doi": "10.1126/science.adx4103?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.adx4103?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Repeated evolution of sociality is associated with reduced mutation rates in spiders",
+      "abstract": "Science, Volume 394, Issue 6830, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aeb4028?af=R",
+      "doi": "10.1126/science.aeb4028?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aeb4028?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites",
+      "abstract": "Science, Volume 394, Issue 6830, Page 1351-1356, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aec6639?af=R",
+      "doi": "10.1126/science.aec6639?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aec6639?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Eating battery noodles for in-body power",
+      "abstract": "Science, Volume 394, Issue 6830, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aec8672?af=R",
+      "doi": "10.1126/science.aec8672?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aec8672?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Extracellular matrix regulates lineage plasticity in prostate cancer through YAP/TEAD",
+      "abstract": "Science, Volume 394, Issue 6830, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aee0783?af=R",
+      "doi": "10.1126/science.aee0783?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aee0783?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Tyrosine halogenation converts α-defensins into potent immunomodulators",
+      "abstract": "Science, Volume 394, Issue 6830, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aee6948?af=R",
+      "doi": "10.1126/science.aee6948?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aee6948?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "mRNAs undergo 5′ nucleotide additions in response to UTP fluctuations",
+      "abstract": "Science, Volume 394, Issue 6830, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aef0738?af=R",
+      "doi": "10.1126/science.aef0738?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aef0738?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Polyamine dysregulation causes resistance to sodium channel–targeting antiseizure medications",
+      "abstract": "Science, Volume 394, Issue 6830, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aef6278?af=R",
+      "doi": "10.1126/science.aef6278?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aef6278?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Supramolecular plastics from carbon dioxide",
+      "abstract": "Science, Volume 394, Issue 6830, Page 1330-1336, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aeg3072?af=R",
+      "doi": "10.1126/science.aeg3072?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aeg3072?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "RNA-guided type III-E CRISPR-Cas protease activates a pore-forming antiphage defense",
+      "abstract": "Science, Volume 394, Issue 6830, Page 1324-1329, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aej0732?af=R",
+      "doi": "10.1126/science.aej0732?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aej0732?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "experiments",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Strongly coupled ultracompressed self-cavity plasmon polaritons at millikelvin temperatures",
+      "abstract": "Science, Volume 394, Issue 6830, Page 1367-1371, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aej8867?af=R",
+      "doi": "10.1126/science.aej8867?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aej8867?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Phase locking nuclear spins in silicon with spin-orbit coupling",
+      "abstract": "Science, Volume 394, Issue 6830, Page 1363-1366, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aek1747?af=R",
+      "doi": "10.1126/science.aek1747?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aek1747?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "High-specific-power lead-free nonlinear pyroelectric generator",
+      "abstract": "Science, Volume 394, Issue 6830, Page 1342-1345, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aek3450?af=R",
+      "doi": "10.1126/science.aek3450?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aek3450?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Alkylotrophic methanogenesis imparts a heavy carbon isotope signature on subsurface methane",
+      "abstract": "Science, Volume 394, Issue 6830, Page 1346-1350, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.adz3871?af=R",
+      "doi": "10.1126/science.adz3871?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.adz3871?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "A stalled 100,000-year-old human expansion wave out of Africa",
+      "abstract": "Science, Volume 394, Issue 6830, Page 1357-1362, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aeg9511?af=R",
+      "doi": "10.1126/science.aeg9511?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aeg9511?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "In Other Journals",
+      "abstract": "Science, Volume 394, Issue 6830, Page 1316-1317, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep0513?af=R",
+      "doi": "10.1126/science.aep0513?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aep0513?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "AI’s slippery slope",
+      "abstract": "Science, Volume 394, Issue 6830, Page 1374-1374, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep0514?af=R",
+      "doi": "10.1126/science.aep0514?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aep0514?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "A division of labor in immune tolerance to food",
+      "abstract": "Science, Volume 394, Issue 6830, Page 1303-1305, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aej6174?af=R",
+      "doi": "10.1126/science.aej6174?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aej6174?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Edible batteries replenish an implant",
+      "abstract": "Science, Volume 394, Issue 6830, Page 1300-1301, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aen4267?af=R",
+      "doi": "10.1126/science.aen4267?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aen4267?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Unlocking drug resistance in epilepsy",
+      "abstract": "Science, Volume 394, Issue 6830, Page 1302-1302, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aen8009?af=R",
+      "doi": "10.1126/science.aen8009?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aen8009?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Holding the shape-shifter",
+      "abstract": "Science, Volume 394, Issue 6830, Page 1305-1306, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aen4659?af=R",
+      "doi": "10.1126/science.aen4659?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aen4659?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Cutting curators undermines herbaria",
+      "abstract": "Science, Volume 394, Issue 6830, Page 1314-1314, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aem9341?af=R",
+      "doi": "10.1126/science.aem9341?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aem9341?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Integrate water safety into fire response",
+      "abstract": "Science, Volume 394, Issue 6830, Page 1314-1314, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aen1621?af=R",
+      "doi": "10.1126/science.aen1621?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aen1621?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Editor’s Note for the Report “Human De-Etiolated-1 Regulates c-Jun by Assembling a CUL4A Ubiquitin Ligase”",
+      "abstract": "Science, Volume 394, Issue 6830, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aeo8920?af=R",
+      "doi": "10.1126/science.aeo8920?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aeo8920?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "experiments",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Include sleep in global change assessments",
+      "abstract": "Science, Volume 394, Issue 6830, Page 1313-1314, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.ael7441?af=R",
+      "doi": "10.1126/science.ael7441?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.ael7441?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Erratum for the Research Article “A pair of chitosan receptors confer broad-spectrum fungal resistance”",
+      "abstract": "Science, Volume 394, Issue 6830, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aeo5063?af=R",
+      "doi": "10.1126/science.aeo5063?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aeo5063?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Math’s metamorphosis",
+      "abstract": "Science, Volume 394, Issue 6830, Page 1290-1291, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep0959?af=R",
+      "doi": "10.1126/science.aep0959?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aep0959?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "2026 Runners-up",
+      "abstract": "Science, Volume 394, Issue 6830, Page 1292-1297, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep0960?af=R",
+      "doi": "10.1126/science.aep0960?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aep0960?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Science",
+      "type": "paper",
+      "title": "Southern Ocean nears shell-dissolving threshold",
+      "abstract": "Science, Volume 394, Issue 6830, Page 1280-1281, December 2026.",
+      "authors": [],
+      "date": null,
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep1007?af=R",
+      "doi": "10.1126/science.aep1007?af=r",
+      "venue": "Science",
+      "id": "doi:10.1126/science.aep1007?af=r",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "science (+5)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "bioRxiv · Biochemistry",
+      "type": "preprint",
+      "title": "2(4,6-O-pyruvyl)Gal motif within a bacterial exopolysaccharide ]]>",
+      "abstract": "",
+      "authors": [],
+      "date": null,
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773234v1?rss=1",
+      "doi": "10.64898/2026.12.11.773234v1?rss=1",
+      "venue": "bioRxiv · Biochemistry",
+      "id": "doi:10.64898/2026.12.11.773234v1?rss=1",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "biorxiv (+1)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Magical leaves and dug-up poetry: Books in brief",
+      "abstract": "",
+      "authors": [
+        "Andrew Robinson"
+      ],
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.1038/d41586-026-04046-3",
+      "doi": "10.1038/d41586-026-04046-3",
+      "venue": "Nature",
+      "id": "doi:10.1038/d41586-026-04046-3",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature (+5)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Developing your grant-proposal playbook",
+      "abstract": "",
+      "authors": [
+        "N. G. Boeck"
+      ],
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.1038/d41586-026-03778-6",
+      "doi": "10.1038/d41586-026-03778-6",
+      "venue": "Nature",
+      "id": "doi:10.1038/d41586-026-03778-6",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature (+5)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+      "abstract": "",
+      "authors": [
+        "Olga Martins de Brito",
+        "Luca Scorrano"
+      ],
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.1038/s41586-026-11216-w",
+      "doi": "10.1038/s41586-026-11216-w",
+      "venue": "Nature",
+      "id": "doi:10.1038/s41586-026-11216-w",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature (+5)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Speed up retractions — or slow down publication",
+      "abstract": "",
+      "authors": [
+        "Adam Marcus"
+      ],
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.1038/d41586-026-04144-2",
+      "doi": "10.1038/d41586-026-04144-2",
+      "venue": "Nature",
+      "id": "doi:10.1038/d41586-026-04144-2",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "experiments",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature (+5)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Briefing Chat: What's in store for AI in 2027?",
+      "abstract": "",
+      "authors": [
+        "Benjamin Thompson",
+        "Elizabeth Gibney"
+      ],
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.1038/d41586-026-04172-y",
+      "doi": "10.1038/d41586-026-04172-y",
+      "venue": "Nature",
+      "id": "doi:10.1038/d41586-026-04172-y",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature (+5)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
+      "abstract": "",
+      "authors": [
+        "Zexu Li",
+        "Wenxuan Wang",
+        "Fajie Wang",
+        "Zaizhe Zhang",
+        "Qiu Yang",
+        "Kenji Watanabe"
+      ],
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.1038/s41586-026-11410-w",
+      "doi": "10.1038/s41586-026-11410-w",
+      "venue": "Nature",
+      "id": "doi:10.1038/s41586-026-11410-w",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature (+5)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "European research funding under threat as ‘runner up’ schemes face budget cuts",
+      "abstract": "",
+      "authors": [
+        "Elliot Yates"
+      ],
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.1038/d41586-026-03912-4",
+      "doi": "10.1038/d41586-026-03912-4",
+      "venue": "Nature",
+      "id": "doi:10.1038/d41586-026-03912-4",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "industry",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature (+5)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Five AI discoveries from the world’s biggest machine-learning conference",
+      "abstract": "",
+      "authors": [
+        "Mohana Basu",
+        "Elizabeth Gibney",
+        "Rachel Fieldhouse"
+      ],
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.1038/d41586-026-04106-8",
+      "doi": "10.1038/d41586-026-04106-8",
+      "venue": "Nature",
+      "id": "doi:10.1038/d41586-026-04106-8",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature (+5)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "The nostalgia trap",
+      "abstract": "",
+      "authors": [
+        "M. J. Pettit"
+      ],
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.1038/d41586-026-04091-y",
+      "doi": "10.1038/d41586-026-04091-y",
+      "venue": "Nature",
+      "id": "doi:10.1038/d41586-026-04091-y",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature (+5)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "The setbacks that catapulted these 14 scientists to career success",
+      "abstract": "",
+      "authors": [
+        "Nada Soufi"
+      ],
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.1038/d41586-026-04073-0",
+      "doi": "10.1038/d41586-026-04073-0",
+      "venue": "Nature",
+      "id": "doi:10.1038/d41586-026-04073-0",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature (+5)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "rss",
+      "sourceLabel": "Nature Communications",
+      "type": "paper",
+      "title": "Plasmodium falciparum populations associated with malaria resurgence in Rwanda]]>",
+      "abstract": "Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-80698-z The authors analyse 1,176 malaria parasite isolates from Rwanda and identify temporal genomic restructuring and enrichment of K189-containing backgrounds in culture, highlighting variants requiring functional validation]]>",
+      "authors": [],
+      "date": "2026-12-18",
+      "url": "https://www.nature.com/articles/s41467-026-80698-z",
+      "doi": "10.1038/s41467-026-80698-z",
+      "venue": "Nature Communications",
+      "id": "doi:10.1038/s41467-026-80698-z",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P1"
+      ],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature communications (+3)",
+        "source": "rss (+1)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Covariation between jaw adductor musculature and temporal fenestration patterns in lepidosaurs",
+      "abstract": "Abstract Amniotes (mammals and reptiles, including birds) have been traditionally classified based on the number and position of temporal fenestrae – openings in the skull behind the orbits. Variation in fenestration patterns is a hallmark of amniote evolution and is thought to reflect morphological and functional diversity of the jaw-closing muscles housed in the temporal region. However, this premise has rarely been tested at a macroevolutionary scale due to the lack of quantitative data on the cranial musculoskeletal system. Among extant amniotes, lepidosaurs (tuatara, lizards, snakes) show an unmatched diversity in temporal region morphology and represent the ideal case study to tackle this question. Here, we test the morpho-functional relationship between jaw-closing muscles and fenestration patterns using quantitative dissection data combined with cranial shape analysis and evolutionary modelling in 149 lepidosaur species. We find that cranial geometry correlates and covaries with jaw-closing muscle morphology and architecture. The loss of temporal bars is associated with relatively smaller and weaker jaw adductors, which show more oblique orientation and reduced force transmission. Furthermore, comparative biomechanical modelling shows that bite force generation capacity is decreased by extensive loss of temporal bones. We propose that innovation in jaw musculature may represent a driver of temporal fenestration evolution.",
+      "authors": [
+        "Antonio Ballell",
+        "Hugo Dutel",
+        "Matteo Fabbri",
+        "Chrissy L. Hammond",
+        "Emily J. Rayfield",
+        "Anthony Herrel"
+      ],
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.1038/s41467-026-81243-8",
+      "doi": "10.1038/s41467-026-81243-8",
+      "venue": "Nature Communications",
+      "id": "doi:10.1038/s41467-026-81243-8",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "experiments",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature communications (+3)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Targeted delivery of selective BET inhibitors",
+      "abstract": "Abstract Minimizing tissue-specific toxicity while enhancing therapeutic selectivity remains a critical challenge in cancer treatment. Although antibody-assisted delivery of chemotherapeutics aims to address this, leading to several approved therapies, issues such as non-specific payload release and poor solid tumour penetration necessitate alternative strategies. Here we engineer T-RT53, a small-molecule-targeted drug conjugate that harnesses the overexpression of prostate-specific membrane antigen (PSMA) in prostate cancer, for the selective delivery and conditional release of RT53, a highly selective epigenetic inhibitor of bromo and extra-terminal (BET) proteins. RT53 phenocopies the effects of the well-established pan-BET inhibitor I-BET762 in vitro, arresting cellular growth and compromising clonogenic potential while down-regulating solute carriers. Furthermore, RT53 exhibits improved antitumour activity in subcutaneous ectopic prostate cancer mouse models. Importantly, PSMA-targeted delivery and conditional release of RT53 achieves superior efficacy in vivo ameliorating on-target, off-tissue toxicity, establishing proof-of-concept for the targeted delivery of small molecule epigenetic chemotherapeutics.",
+      "authors": [
+        "Rui Traquete",
+        "Elizabeth Henderson",
+        "Cong Tang",
+        "Sarah Picaud",
+        "Takao Fujisawa",
+        "Ana Guerreiro"
+      ],
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.1038/s41467-026-80474-z",
+      "doi": "10.1038/s41467-026-80474-z",
+      "venue": "Nature Communications",
+      "id": "doi:10.1038/s41467-026-80474-z",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "experiments",
+      "projectsSuggested": [
+        "P2"
+      ],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature communications (+3)",
+        "source": "crossref (+2)",
+        "excluded": [
+          "small-molecule",
+          "small molecule"
+        ]
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Volcanic sulphur forcing of marine phosphorus cycling and redox dynamics during Earth’s middle age",
+      "abstract": "Abstract Large Igneous Province (LIP) volcanism is commonly considered to have driven ocean deoxygenation and associated mass extinctions during the Phanerozoic. However, the impacts of LIP degassing on marine redox dynamics and phosphorus recycling in the prevailingly low-oxygen Precambrian environment remain poorly understood. Here, we present mercury isotope, iron speciation and phosphorus phase partitioning data for ~1.26 billion-year-old marine sediments in South China, to reconstruct the response of the phosphorus cycle to LIP volcanism. Our data indicate that LIP volcanism triggered enhanced sulphide production in the marine realm, which increased phosphorus recycling and stimulated surface ocean primary production, thereby promoting organic carbon and pyrite burial. This facilitated net marine oxygen accumulation, with repeated volcanic pulses ultimately resulting in more extensive ocean ventilation. We propose that while LIP volcanism may have caused short-term ecological crises, the ensuing redox-nutrient feedbacks promoted surface oxygenation and expanded ecospace for early eukaryotes during Earth’s middle age.",
+      "authors": [
+        "Longfei Sun",
+        "Jeroen E. Sonke",
+        "Simon W. Poulton",
+        "Dongjie Tang",
+        "Xiaoying Shi",
+        "Xinqiang Wang"
+      ],
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.1038/s41467-026-80622-5",
+      "doi": "10.1038/s41467-026-80622-5",
+      "venue": "Nature Communications",
+      "id": "doi:10.1038/s41467-026-80622-5",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "tools",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature communications (+3)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Antiphase boundary-engineered ferroelectric domain wall hopping and electronic transport",
+      "abstract": "",
+      "authors": [
+        "Haoze Zhang",
+        "Liqiang He",
+        "Liqiang Xu",
+        "Chao Li",
+        "Dong Wang",
+        "Feng Chen"
+      ],
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.1038/s41467-026-81253-6",
+      "doi": "10.1038/s41467-026-81253-6",
+      "venue": "Nature Communications",
+      "id": "doi:10.1038/s41467-026-81253-6",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "methods",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature communications (+3)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    },
+    {
+      "source": "crossref",
+      "sourceLabel": "Crossref",
+      "type": "paper",
+      "title": "Disruption of shared neural representations of self and others’ aversive experiences in the ventromedial prefrontal cortex of Shank3-deficient mice",
+      "abstract": "Abstract Empathy, the ability to sense and respond to the emotions of others, is a fundamental component of social cognition. Individuals with autism spectrum disorder (ASD) frequently exhibit impairments in empathic ability, but the underlying neural mechanisms remain unclear. Here we show that male Shank3 knockout (KO) mice, a genetic model of ASD, display impaired empathic behavioral responses during an observational fear task. Conditional knockout (cKO) of Shank3 in the ventromedial prefrontal cortex (vmPFC) via in vivo genome editing reproduced these impairments. vmPFC neurons showed congruent and shared representations of self- and other-shock experiences in wild-type mice, but these representations were disrupted in both Shank3 -KO and Shank3- vmPFC-cKO mice. Furthermore, optogenetic inhibition of vmPFC neurons activated by self-shock experience altered escape behavior induced by other-shock experience. Together, our findings highlight a pivotal function of Shank3 in the vmPFC in supporting shared neural representations of self and others and regulating empathic behavioral responses.",
+      "authors": [
+        "Ziyan Huang",
+        "Myung Chung",
+        "Lisa Tatsumi",
+        "Teruhiro Okuyama"
+      ],
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.1038/s41467-026-79795-w",
+      "doi": "10.1038/s41467-026-79795-w",
+      "venue": "Nature Communications",
+      "id": "doi:10.1038/s41467-026-79795-w",
+      "tags": [],
+      "score": 0,
+      "pass": false,
+      "category": "experiments",
+      "projectsSuggested": [],
+      "reasons": {
+        "core": [],
+        "method": [],
+        "context": [],
+        "venue": "nature communications (+3)",
+        "source": "crossref (+2)",
+        "excluded": []
+      }
+    }
+  ]
+}
